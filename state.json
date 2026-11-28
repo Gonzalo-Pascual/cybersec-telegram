@@ -2587,9 +2587,28 @@
     "kev:CVE-2026-120705": 1795810409.123966,
     "kev:CVE-2026-129243": 1795810409.123966,
     "kev:CVE-2026-136716": 1795810409.123966,
-    "0aae3fa2de4db24721b0aeaa00d2a60c6de4738cae2bd547578cc67fccb32429": 1795863433.077724
+    "0aae3fa2de4db24721b0aeaa00d2a60c6de4738cae2bd547578cc67fccb32429": 1795863433.077724,
+    "deb8179cac41209e0115f8b2c3efafb600794240abd42435b4cb3f62a1e26d29": 1795891690.975748,
+    "b191f82c83a2c520c75beefe75668ad803608d7af7695e683257cd24dfc2bc7c": 1795891690.975748
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "deb8179cac41209e0115f8b2c3efafb600794240abd42435b4cb3f62a1e26d29",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "at": 1795891690.975748,
+      "priority": 1
+    },
+    {
+      "id": "b191f82c83a2c520c75beefe75668ad803608d7af7695e683257cd24dfc2bc7c",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "at": 1795891690.975748,
+      "priority": 2
+    }
+  ],
   "last_digest": "2026-11-28",
   "cvss_cache": {
     "CVE-2026-109619": {
