@@ -2589,9 +2589,28 @@
     "kev:CVE-2026-136716": 1795810409.123966,
     "0aae3fa2de4db24721b0aeaa00d2a60c6de4738cae2bd547578cc67fccb32429": 1795863433.077724,
     "deb8179cac41209e0115f8b2c3efafb600794240abd42435b4cb3f62a1e26d29": 1795891690.975748,
-    "b191f82c83a2c520c75beefe75668ad803608d7af7695e683257cd24dfc2bc7c": 1795891690.975748
+    "b191f82c83a2c520c75beefe75668ad803608d7af7695e683257cd24dfc2bc7c": 1795891690.975748,
+    "0779ba823e74509a138d501180b02bfec024dbe7e68db0b5d28206377327463d": 1795969520.514549,
+    "361d49b9f351fcc492d1e302c32a2a98de3f49fb232c5bb451f5f47cf344f837": 1795969520.514549
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "0779ba823e74509a138d501180b02bfec024dbe7e68db0b5d28206377327463d",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "at": 1795969520.514549,
+      "priority": 1
+    },
+    {
+      "id": "361d49b9f351fcc492d1e302c32a2a98de3f49fb232c5bb451f5f47cf344f837",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "at": 1795969520.514549,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-11-29",
   "cvss_cache": {
     "CVE-2026-109619": {
