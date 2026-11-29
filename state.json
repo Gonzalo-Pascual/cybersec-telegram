@@ -2591,25 +2591,8 @@
     "deb8179cac41209e0115f8b2c3efafb600794240abd42435b4cb3f62a1e26d29": 1795891690.975748,
     "b191f82c83a2c520c75beefe75668ad803608d7af7695e683257cd24dfc2bc7c": 1795891690.975748
   },
-  "digest": [
-    {
-      "id": "deb8179cac41209e0115f8b2c3efafb600794240abd42435b4cb3f62a1e26d29",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "at": 1795891690.975748,
-      "priority": 1
-    },
-    {
-      "id": "b191f82c83a2c520c75beefe75668ad803608d7af7695e683257cd24dfc2bc7c",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "at": 1795891690.975748,
-      "priority": 2
-    }
-  ],
-  "last_digest": "2026-11-28",
+  "digest": [],
+  "last_digest": "2026-11-29",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
