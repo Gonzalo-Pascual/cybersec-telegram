@@ -2591,27 +2591,22 @@
     "deb8179cac41209e0115f8b2c3efafb600794240abd42435b4cb3f62a1e26d29": 1795891690.975748,
     "b191f82c83a2c520c75beefe75668ad803608d7af7695e683257cd24dfc2bc7c": 1795891690.975748,
     "0779ba823e74509a138d501180b02bfec024dbe7e68db0b5d28206377327463d": 1795969520.514549,
-    "361d49b9f351fcc492d1e302c32a2a98de3f49fb232c5bb451f5f47cf344f837": 1795969520.514549
+    "361d49b9f351fcc492d1e302c32a2a98de3f49fb232c5bb451f5f47cf344f837": 1795969520.514549,
+    "3aaa9cd61808544d9bbf41b60c1c8f417e632e39b869ba5bb1cf0c50996d40bf": 1796049459.350535,
+    "8095d802d9d054344f0a599988546afdd3d6cbb7d2c218b767225434a40ef5d8": 1796049459.350535,
+    "68fa78524ad7412040637674f2d8d5e7e4c1348c131daf2d633a9838352b4984": 1796049459.350535,
+    "6ac573cfeb1facbc1445fb757220709ef4f1d2a41d5bec386dcde14caa4e8659": 1796049459.350535,
+    "ac4f25f50ad8de9fbe57cd91fe55624c23ab5cffe1656173f8da104282144d1e": 1796049459.350535,
+    "02dd323a5ec00acfb31a697ef8529a70fe57ff400ddeae00b56754021cb7c355": 1796049459.350535,
+    "5a6ba1735d406445c1ce46c658b037714ab4299cf12deedef846a31ba80a8a0d": 1796049459.350535,
+    "f2c92ea6261484b69ce4cc20741b9bf55555f297304acead02db0cc63e7879e4": 1796049459.350535,
+    "264c96458da799bfb6a186a13a2be1a41ac15c8ef4adcd676da286c287a36ca4": 1796049459.350535,
+    "28f9de41fbc0ad31f01c830661937018c1f97d908fd4865545a3ff653c2f0154": 1796049459.350535,
+    "789647a14c042eabb36810e34b478d9a88755242c5538c1db7380e35b6b3d3d2": 1796049459.350535,
+    "0099b03cb4510253a0d8d73dd7f1c3a22af2d4f4759f5ccd07d885bc5e949345": 1796049459.350535
   },
-  "digest": [
-    {
-      "id": "0779ba823e74509a138d501180b02bfec024dbe7e68db0b5d28206377327463d",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "at": 1795969520.514549,
-      "priority": 1
-    },
-    {
-      "id": "361d49b9f351fcc492d1e302c32a2a98de3f49fb232c5bb451f5f47cf344f837",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "at": 1795969520.514549,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-11-29",
+  "digest": [],
+  "last_digest": "2026-11-30",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
@@ -2884,6 +2879,14 @@
     "CVE-2026-112189": {
       "score": 5.1,
       "at": 1795810445.3913205
+    },
+    "CVE-2026-127054": {
+      "score": 7.2,
+      "at": 1796049464.685163
+    },
+    "CVE-2026-138391": {
+      "score": 9.3,
+      "at": 1796049471.7921977
     }
   }
 }
