@@ -2603,9 +2603,102 @@
     "264c96458da799bfb6a186a13a2be1a41ac15c8ef4adcd676da286c287a36ca4": 1796049459.350535,
     "28f9de41fbc0ad31f01c830661937018c1f97d908fd4865545a3ff653c2f0154": 1796049459.350535,
     "789647a14c042eabb36810e34b478d9a88755242c5538c1db7380e35b6b3d3d2": 1796049459.350535,
-    "0099b03cb4510253a0d8d73dd7f1c3a22af2d4f4759f5ccd07d885bc5e949345": 1796049459.350535
+    "0099b03cb4510253a0d8d73dd7f1c3a22af2d4f4759f5ccd07d885bc5e949345": 1796049459.350535,
+    "1bb9c0f551360e945fa3fa2d8e7b0d8c3304fb58265db2de6996efeacc344f1d": 1796101564.958769,
+    "38f8423b15c52ad50375cb06c1ee16ff818c3597bb05a36ba07de79dcb6fad43": 1796101564.958769,
+    "e5d25d62ffab3d6d92a3827e8320c5ef271dd2a7993fff2b1adbc39bf49419d4": 1796101564.958769,
+    "e8c3d82bf19a85e550a38d1c1aceada4902c168db541a7502794973be8276f38": 1796101564.958769,
+    "24d761637fb52cd36d98f0f2d7ed872e45c51ac40a6e82810755474cfbd8b761": 1796101564.958769,
+    "bfa7f7f6a13f36ef83db4c94e0ce924ff921195ab5acd4911e7062cec6cf66d6": 1796101564.958769,
+    "da6c07163f0b6cb69e521fb66b7174f8529f35c97d8af2505157fb842faecbaf": 1796101564.958769,
+    "a53cd26686a73d63da07e3ae30076d6f9a798a3bf371fe30e083fc2585a70322": 1796101564.958769,
+    "6713cf517506133019bf01d046bb96e97d90ffb734cb5aa6e78b9427d13cd9a9": 1796101564.958769,
+    "18f5e7a73796beccac55c7f1c0f67782423714629f51c0f2e577bb353de3ec2e": 1796101564.958769,
+    "kev:CVE-2026-125160": 1796101564.958769,
+    "kev:CVE-2026-61500": 1796101564.958769
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "1bb9c0f551360e945fa3fa2d8e7b0d8c3304fb58265db2de6996efeacc344f1d",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "at": 1796101564.958769,
+      "priority": 1
+    },
+    {
+      "id": "38f8423b15c52ad50375cb06c1ee16ff818c3597bb05a36ba07de79dcb6fad43",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "at": 1796101564.958769,
+      "priority": 1
+    },
+    {
+      "id": "e5d25d62ffab3d6d92a3827e8320c5ef271dd2a7993fff2b1adbc39bf49419d4",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "at": 1796101564.958769,
+      "priority": 1
+    },
+    {
+      "id": "e8c3d82bf19a85e550a38d1c1aceada4902c168db541a7502794973be8276f38",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "at": 1796101564.958769,
+      "priority": 2
+    },
+    {
+      "id": "24d761637fb52cd36d98f0f2d7ed872e45c51ac40a6e82810755474cfbd8b761",
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "at": 1796101564.958769,
+      "priority": 1
+    },
+    {
+      "id": "bfa7f7f6a13f36ef83db4c94e0ce924ff921195ab5acd4911e7062cec6cf66d6",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "at": 1796101564.958769,
+      "priority": 1
+    },
+    {
+      "id": "da6c07163f0b6cb69e521fb66b7174f8529f35c97d8af2505157fb842faecbaf",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "at": 1796101564.958769,
+      "priority": 1
+    },
+    {
+      "id": "a53cd26686a73d63da07e3ae30076d6f9a798a3bf371fe30e083fc2585a70322",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "at": 1796101564.958769,
+      "priority": 1
+    },
+    {
+      "id": "6713cf517506133019bf01d046bb96e97d90ffb734cb5aa6e78b9427d13cd9a9",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "at": 1796101564.958769,
+      "priority": 1
+    },
+    {
+      "id": "18f5e7a73796beccac55c7f1c0f67782423714629f51c0f2e577bb353de3ec2e",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "at": 1796101564.958769,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-11-30",
   "cvss_cache": {
     "CVE-2026-109619": {
@@ -2887,6 +2980,10 @@
     "CVE-2026-138391": {
       "score": 9.3,
       "at": 1796049471.7921977
+    },
+    "CVE-2026-125812": {
+      "score": 9.8,
+      "at": 1796101572.6408625
     }
   }
 }
