@@ -2641,283 +2641,24 @@
     "d17b58a381785eabed54c8c22129a5aa633543c26abf71d4f5a8dafe22b3f8d3": 1796168987.287755,
     "3f1a66cbef067fb3b46d05d4f922bd5808c14ccdabc71fee2c3ce3e5b0b4a234": 1796168987.287755,
     "a98c77e84b1b9d42c0c2ce562c861530bba2abf4c5440b56614f0f63691ef176": 1796168987.287755,
-    "e485ad793bfa63857e292788fe60622d3752727c499ed3d1c4e6ddfd73e88a3e": 1796168987.287755
+    "e485ad793bfa63857e292788fe60622d3752727c499ed3d1c4e6ddfd73e88a3e": 1796168987.287755,
+    "d331878b8390d216b5f3ca725e5f4682de8d69dea78c993abb30cf6f082c917d": 1796236607.070462,
+    "c75478177617e6161347ce5131127922661b9f1bf575b077cc524b0909bbe9e3": 1796236607.070462,
+    "d611d8adab94a03c986ce1e39c2302c7e44d0cb28498e92fb975cde33f24510b": 1796236607.070462,
+    "62da508ab2d1c8d7fd4247de3d4e0a35fbcaaf4ae240ce99952757432dad0015": 1796236607.070462,
+    "b783b84089e872de3fbff5aeb590f968df0e083e2091107ee1a5440178d28b01": 1796236607.070462,
+    "cb638e49948db5befea1f2afcc2fb2f34c72b80d06bc757eb0141d89b1bdc7d2": 1796236607.070462,
+    "193f8caddf58c04c1143eebecd8f9760181df40260ab0e4038e8a5e809a5e200": 1796236607.070462,
+    "4faf8188175da915d13d32796cf118756adfe37e26258635b301b120b22b8329": 1796236607.070462,
+    "b32df80fdbb4a528681cf82554c119aa6c0e4aaa07e9621f87b3c66a733b19f2": 1796236607.070462,
+    "a29280b136cf3f7d8d3ba00e78686c8ef9d0efb1a895fad86dd6e91e4cf52043": 1796236607.070462,
+    "c9848f02fb64af1d16f248db92f6250cc5aaceec99cd54b8b6819312326b81bd": 1796236607.070462,
+    "6e640f0a999ee258b6aafd6fd91a722a1c341bbe3261e9dfa9698ded16aaa1ce": 1796236607.070462,
+    "4b4a0647b640d0804870aa4176a6386b52a2845c3d2c4e2649ca8f66fdaf6006": 1796236607.070462,
+    "b7df70d5c4d852e6014d678a27a7f9f3f869e453eaa2b5e4762b2c7d8ba6ab8f": 1796236607.070462
   },
-  "digest": [
-    {
-      "id": "1bb9c0f551360e945fa3fa2d8e7b0d8c3304fb58265db2de6996efeacc344f1d",
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "at": 1796101564.958769,
-      "priority": 1
-    },
-    {
-      "id": "38f8423b15c52ad50375cb06c1ee16ff818c3597bb05a36ba07de79dcb6fad43",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "at": 1796101564.958769,
-      "priority": 1
-    },
-    {
-      "id": "e5d25d62ffab3d6d92a3827e8320c5ef271dd2a7993fff2b1adbc39bf49419d4",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "at": 1796101564.958769,
-      "priority": 1
-    },
-    {
-      "id": "e8c3d82bf19a85e550a38d1c1aceada4902c168db541a7502794973be8276f38",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "at": 1796101564.958769,
-      "priority": 2
-    },
-    {
-      "id": "24d761637fb52cd36d98f0f2d7ed872e45c51ac40a6e82810755474cfbd8b761",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "at": 1796101564.958769,
-      "priority": 1
-    },
-    {
-      "id": "bfa7f7f6a13f36ef83db4c94e0ce924ff921195ab5acd4911e7062cec6cf66d6",
-      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-      "at": 1796101564.958769,
-      "priority": 1
-    },
-    {
-      "id": "da6c07163f0b6cb69e521fb66b7174f8529f35c97d8af2505157fb842faecbaf",
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "at": 1796101564.958769,
-      "priority": 1
-    },
-    {
-      "id": "a53cd26686a73d63da07e3ae30076d6f9a798a3bf371fe30e083fc2585a70322",
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "at": 1796101564.958769,
-      "priority": 1
-    },
-    {
-      "id": "6713cf517506133019bf01d046bb96e97d90ffb734cb5aa6e78b9427d13cd9a9",
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "at": 1796101564.958769,
-      "priority": 1
-    },
-    {
-      "id": "18f5e7a73796beccac55c7f1c0f67782423714629f51c0f2e577bb353de3ec2e",
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "at": 1796101564.958769,
-      "priority": 1
-    },
-    {
-      "id": "225e28acf3d57a4b9b6d96db9c90ac48caeb03899baeaa528ad29f0ad0d5ed98",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "at": 1796168987.287755,
-      "priority": 2
-    },
-    {
-      "id": "e127e1059e9073bd189fc0c3b96c4a6524d4fdf4675cec60049fd2cc5f952c02",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "at": 1796168987.287755,
-      "priority": 2
-    },
-    {
-      "id": "503af6ef28532ef28b9c64e3fbb96e8d20217e4ba350a4d64a6550eabc0000b1",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "c3e11900ab914b1a45470945fff1f38b28b872800bb614a76cc435f1b4c91f6d",
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "c5f8675ea0164d5f067b4735213b1e62dae0d93e106fc0713e1983cd3e475de2",
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "4b608107d978b4b7f3c09c6df9434dd431f8b5aa1e47dc6fb2b6e5bfb5a9b283",
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "14df50ade3c66c7bec8a8f2558ec27f4743706530e8afc57095914f31aa2befd",
-      "title": "Why the Service Desk Must Rethink Identity Verification",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "94bea35a31d9f6c3f5de4fe6eac8b6a3b95c3c507700fcc3a4340abb9046fad3",
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "ddf3c81b8dcd85b37aa1d4c6cf8cdf6d8977951b6773e76746e2f7d9a1dcae87",
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "019ffd11ab889a7d4705df6f8732d4ce041eb5d09916ea262271c6b230cff318",
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "17a6552ac538854c58688f508d38b456d0c8de92944a4cef0f07997359c508f3",
-      "title": "CISA warns of hackers using AI tools to target federal agencies",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "4203776f0b26d7e8b68d29d52fbf6aa36e58bccfacb3f15a68fe52f242789a87",
-      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "ff9575c29d05a1b46128c3d1d8b098dd937feea28d9eccbf004d508ba781222d",
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "6878f47ca6d438f9dc8a8ab3d65ccdda3e3f1693ed4baa3373d0a2c6c0ab96d6",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "d8d26f88efd5b30c32f3677587fdf562b49bf431c475280125fb4b9ebf1bb4ec",
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "at": 1796168987.287755,
-      "priority": 2
-    },
-    {
-      "id": "030493a203878f2efe46461d21aea7dae45881d37df4439561d5491b3e4b13d7",
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "at": 1796168987.287755,
-      "priority": 2
-    },
-    {
-      "id": "ed819520aa28dd5840737ab95b13b3d5c479e8534257e279bfb5a8cda10e7847",
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "3a88e20489a026db98e57c34fe5edbf0e94bbd2ed5363725b50fcee7a67b6b99",
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "348acc0e42968921c341700b3a692a712fd4929e65f2b843096517165b280021",
-      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-      "at": 1796168987.287755,
-      "priority": 2
-    },
-    {
-      "id": "ffbec2fe534e82ebeba2f6b667d9868ea7af55d7161b56e07925f9f60ced4a23",
-      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-      "at": 1796168987.287755,
-      "priority": 2
-    },
-    {
-      "id": "d17b58a381785eabed54c8c22129a5aa633543c26abf71d4f5a8dafe22b3f8d3",
-      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "3f1a66cbef067fb3b46d05d4f922bd5808c14ccdabc71fee2c3ce3e5b0b4a234",
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-      "at": 1796168987.287755,
-      "priority": 2
-    },
-    {
-      "id": "a98c77e84b1b9d42c0c2ce562c861530bba2abf4c5440b56614f0f63691ef176",
-      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-      "at": 1796168987.287755,
-      "priority": 1
-    },
-    {
-      "id": "e485ad793bfa63857e292788fe60622d3752727c499ed3d1c4e6ddfd73e88a3e",
-      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-      "at": 1796168987.287755,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-11-30",
+  "digest": [],
+  "last_digest": "2026-12-02",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
@@ -3210,6 +2951,14 @@
     "CVE-2026-129715": {
       "score": 9.5,
       "at": 1796169002.2368233
+    },
+    "CVE-2026-129728": {
+      "score": 8.5,
+      "at": 1796236617.713005
+    },
+    "CVE-2026-137285": {
+      "score": 10.0,
+      "at": 1796236627.9429255
     }
   }
 }
