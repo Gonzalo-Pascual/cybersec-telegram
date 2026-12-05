@@ -2713,107 +2713,12 @@
     "kev:CVE-2026-80325": 1796411344.584638,
     "kev:CVE-2026-80326": 1796411344.584638,
     "df1db08f1c27589d4c86ee89378cf7e5c6c7271395b0f5aa88e22fdac5b1d1d7": 1796435241.651321,
-    "43f0184e95a429015077a23b564d74cbef54706cb01e8da1e884b055ef667280": 1796435241.651321
+    "43f0184e95a429015077a23b564d74cbef54706cb01e8da1e884b055ef667280": 1796435241.651321,
+    "dd58665fb776874612683bd9d56a5305286049a2e055a8f4f25799adf8e76612": 1796464363.8267,
+    "551fc31bbd82c6faa8f752b7cf2473e2563ebceedaa3709bab01e994b19de4dd": 1796464363.8267
   },
-  "digest": [
-    {
-      "id": "af45b356ba2aa44f446643ecdecfbffd1f523b95daef158842c28f655349b287",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "4b048d7dfe934113b70143610c9e771c93c8f413f7da44a431e680fa4945cdff",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "2d0ace3092d5ff9e8259feb274132e3efea51bb2dd62aa038927e062de6d2b3a",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "c31d0561dff705d9d37b10d4e59d180acac1bed7a3ae36f2dfdd7b2818e6f870",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "e72d749f9623732d3e5a053bc44140905ff233fdcb73ce524d459ea4f176bb48",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "835084be09f6d199609d81b634d0f55e3c07c314660ea2f531376584a2b0b17b",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "15cda974c2c9481f3bbeeba380463611a1910a0db2e7b8958363218d3cb2ba2d",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "08fb91fa98eb86fcaf4737958b79cd3458b578567427cfb3154e077d4b5d244c",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "ea67ebedbdf9096858336250b892a288ac23ff220b0ca495b9db5208feeef6d0",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "942df81ba76be9a8993d7b8b66de6c30f5aa3267bdc7072031347fe49861ec4f",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "at": 1796411344.584638,
-      "priority": 1
-    },
-    {
-      "id": "df1db08f1c27589d4c86ee89378cf7e5c6c7271395b0f5aa88e22fdac5b1d1d7",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "at": 1796435241.651321,
-      "priority": 2
-    },
-    {
-      "id": "43f0184e95a429015077a23b564d74cbef54706cb01e8da1e884b055ef667280",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "at": 1796435241.651321,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-04",
+  "digest": [],
+  "last_digest": "2026-12-05",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
