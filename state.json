@@ -2715,9 +2715,55 @@
     "df1db08f1c27589d4c86ee89378cf7e5c6c7271395b0f5aa88e22fdac5b1d1d7": 1796435241.651321,
     "43f0184e95a429015077a23b564d74cbef54706cb01e8da1e884b055ef667280": 1796435241.651321,
     "dd58665fb776874612683bd9d56a5305286049a2e055a8f4f25799adf8e76612": 1796464363.8267,
-    "551fc31bbd82c6faa8f752b7cf2473e2563ebceedaa3709bab01e994b19de4dd": 1796464363.8267
+    "551fc31bbd82c6faa8f752b7cf2473e2563ebceedaa3709bab01e994b19de4dd": 1796464363.8267,
+    "b3892b471470884bbacccff079fb489dfefba6460e6c21aca23808b60492a1fc": 1796495686.557588,
+    "ce5f118c098722ee980a472c56307ba5423d75602bf8cc368a540f8a58b50b6c": 1796495686.557588,
+    "c12500a403aac2dc11fae350ea3df6a97cbbe05f385108d3fa9fb60fcb59f9ba": 1796495686.557588,
+    "379a61a8b6305d3081aa5b0f59bcf7a6cb7a7ae6a63978c17392a1dccc86a525": 1796495686.557588,
+    "3cb9fb8fce209e757c4daa8a92debc868ee176e51024f074818c2641c2a0df05": 1796495686.557588
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "b3892b471470884bbacccff079fb489dfefba6460e6c21aca23808b60492a1fc",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "at": 1796495686.557588,
+      "priority": 1
+    },
+    {
+      "id": "ce5f118c098722ee980a472c56307ba5423d75602bf8cc368a540f8a58b50b6c",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "at": 1796495686.557588,
+      "priority": 1
+    },
+    {
+      "id": "c12500a403aac2dc11fae350ea3df6a97cbbe05f385108d3fa9fb60fcb59f9ba",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "at": 1796495686.557588,
+      "priority": 1
+    },
+    {
+      "id": "379a61a8b6305d3081aa5b0f59bcf7a6cb7a7ae6a63978c17392a1dccc86a525",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "at": 1796495686.557588,
+      "priority": 1
+    },
+    {
+      "id": "3cb9fb8fce209e757c4daa8a92debc868ee176e51024f074818c2641c2a0df05",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "at": 1796495686.557588,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-05",
   "cvss_cache": {
     "CVE-2026-109619": {
