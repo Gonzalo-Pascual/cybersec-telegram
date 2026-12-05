@@ -2711,7 +2711,9 @@
     "942df81ba76be9a8993d7b8b66de6c30f5aa3267bdc7072031347fe49861ec4f": 1796411344.584638,
     "kev:CVE-2026-139934": 1796411344.584638,
     "kev:CVE-2026-80325": 1796411344.584638,
-    "kev:CVE-2026-80326": 1796411344.584638
+    "kev:CVE-2026-80326": 1796411344.584638,
+    "df1db08f1c27589d4c86ee89378cf7e5c6c7271395b0f5aa88e22fdac5b1d1d7": 1796435241.651321,
+    "43f0184e95a429015077a23b564d74cbef54706cb01e8da1e884b055ef667280": 1796435241.651321
   },
   "digest": [
     {
@@ -2792,6 +2794,22 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
       "at": 1796411344.584638,
+      "priority": 1
+    },
+    {
+      "id": "df1db08f1c27589d4c86ee89378cf7e5c6c7271395b0f5aa88e22fdac5b1d1d7",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "at": 1796435241.651321,
+      "priority": 2
+    },
+    {
+      "id": "43f0184e95a429015077a23b564d74cbef54706cb01e8da1e884b055ef667280",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "at": 1796435241.651321,
       "priority": 1
     }
   ],
