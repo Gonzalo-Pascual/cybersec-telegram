@@ -2724,7 +2724,11 @@
     "09bedf02d9294f67cfeb81c6921620f1426185f9214eee347d22ac770e822b00": 1796517269.949164,
     "709bea0999e5baf3d6b72c1c40d84a7bd1bad13acc7aedd07ec94391c5c48e5a": 1796517269.949164,
     "51893900fc9b1db3349f621e9fa7a23386ae317a4135a741346580c33daf6b26": 1796517269.949164,
-    "0cf398d9fbc5152fa322f00aece0b808f4a090b67f74f50d674aa637485bbf47": 1796577130.255466
+    "0cf398d9fbc5152fa322f00aece0b808f4a090b67f74f50d674aa637485bbf47": 1796577130.255466,
+    "d3fad4780a68f20e2e2c50ff839c27627cc258cefcdbe27b16aacd3166148263": 1796599488.679968,
+    "35f74626707a83ed737a0c5672ccc5a86a2981102b60051e57185567836301c8": 1796599488.679968,
+    "02872656f0c6e5a2b4f41345854c17fd0efc4f2694016d0c60c023b7e2b46c3e": 1796599488.679968,
+    "e03176974b89257e3629581095681c41d028622c8b150c894b20941462d9b556": 1796599488.679968
   },
   "digest": [
     {
@@ -2733,6 +2737,38 @@
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
       "at": 1796577130.255466,
+      "priority": 1
+    },
+    {
+      "id": "d3fad4780a68f20e2e2c50ff839c27627cc258cefcdbe27b16aacd3166148263",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "at": 1796599488.679968,
+      "priority": 1
+    },
+    {
+      "id": "35f74626707a83ed737a0c5672ccc5a86a2981102b60051e57185567836301c8",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "at": 1796599488.679968,
+      "priority": 1
+    },
+    {
+      "id": "02872656f0c6e5a2b4f41345854c17fd0efc4f2694016d0c60c023b7e2b46c3e",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "at": 1796599488.679968,
+      "priority": 1
+    },
+    {
+      "id": "e03176974b89257e3629581095681c41d028622c8b150c894b20941462d9b556",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "at": 1796599488.679968,
       "priority": 1
     }
   ],
