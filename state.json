@@ -2720,7 +2720,10 @@
     "ce5f118c098722ee980a472c56307ba5423d75602bf8cc368a540f8a58b50b6c": 1796495686.557588,
     "c12500a403aac2dc11fae350ea3df6a97cbbe05f385108d3fa9fb60fcb59f9ba": 1796495686.557588,
     "379a61a8b6305d3081aa5b0f59bcf7a6cb7a7ae6a63978c17392a1dccc86a525": 1796495686.557588,
-    "3cb9fb8fce209e757c4daa8a92debc868ee176e51024f074818c2641c2a0df05": 1796495686.557588
+    "3cb9fb8fce209e757c4daa8a92debc868ee176e51024f074818c2641c2a0df05": 1796495686.557588,
+    "09bedf02d9294f67cfeb81c6921620f1426185f9214eee347d22ac770e822b00": 1796517269.949164,
+    "709bea0999e5baf3d6b72c1c40d84a7bd1bad13acc7aedd07ec94391c5c48e5a": 1796517269.949164,
+    "51893900fc9b1db3349f621e9fa7a23386ae317a4135a741346580c33daf6b26": 1796517269.949164
   },
   "digest": [
     {
@@ -2761,6 +2764,30 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
       "at": 1796495686.557588,
+      "priority": 1
+    },
+    {
+      "id": "09bedf02d9294f67cfeb81c6921620f1426185f9214eee347d22ac770e822b00",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "at": 1796517269.949164,
+      "priority": 1
+    },
+    {
+      "id": "709bea0999e5baf3d6b72c1c40d84a7bd1bad13acc7aedd07ec94391c5c48e5a",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "at": 1796517269.949164,
+      "priority": 1
+    },
+    {
+      "id": "51893900fc9b1db3349f621e9fa7a23386ae317a4135a741346580c33daf6b26",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "at": 1796517269.949164,
       "priority": 1
     }
   ],
