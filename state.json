@@ -2725,73 +2725,8 @@
     "709bea0999e5baf3d6b72c1c40d84a7bd1bad13acc7aedd07ec94391c5c48e5a": 1796517269.949164,
     "51893900fc9b1db3349f621e9fa7a23386ae317a4135a741346580c33daf6b26": 1796517269.949164
   },
-  "digest": [
-    {
-      "id": "b3892b471470884bbacccff079fb489dfefba6460e6c21aca23808b60492a1fc",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "at": 1796495686.557588,
-      "priority": 1
-    },
-    {
-      "id": "ce5f118c098722ee980a472c56307ba5423d75602bf8cc368a540f8a58b50b6c",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "at": 1796495686.557588,
-      "priority": 1
-    },
-    {
-      "id": "c12500a403aac2dc11fae350ea3df6a97cbbe05f385108d3fa9fb60fcb59f9ba",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "at": 1796495686.557588,
-      "priority": 1
-    },
-    {
-      "id": "379a61a8b6305d3081aa5b0f59bcf7a6cb7a7ae6a63978c17392a1dccc86a525",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "at": 1796495686.557588,
-      "priority": 1
-    },
-    {
-      "id": "3cb9fb8fce209e757c4daa8a92debc868ee176e51024f074818c2641c2a0df05",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "at": 1796495686.557588,
-      "priority": 1
-    },
-    {
-      "id": "09bedf02d9294f67cfeb81c6921620f1426185f9214eee347d22ac770e822b00",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "at": 1796517269.949164,
-      "priority": 1
-    },
-    {
-      "id": "709bea0999e5baf3d6b72c1c40d84a7bd1bad13acc7aedd07ec94391c5c48e5a",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "at": 1796517269.949164,
-      "priority": 1
-    },
-    {
-      "id": "51893900fc9b1db3349f621e9fa7a23386ae317a4135a741346580c33daf6b26",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "at": 1796517269.949164,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-05",
+  "digest": [],
+  "last_digest": "2026-12-06",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
