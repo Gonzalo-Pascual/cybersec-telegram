@@ -2728,51 +2728,22 @@
     "d3fad4780a68f20e2e2c50ff839c27627cc258cefcdbe27b16aacd3166148263": 1796599488.679968,
     "35f74626707a83ed737a0c5672ccc5a86a2981102b60051e57185567836301c8": 1796599488.679968,
     "02872656f0c6e5a2b4f41345854c17fd0efc4f2694016d0c60c023b7e2b46c3e": 1796599488.679968,
-    "e03176974b89257e3629581095681c41d028622c8b150c894b20941462d9b556": 1796599488.679968
+    "e03176974b89257e3629581095681c41d028622c8b150c894b20941462d9b556": 1796599488.679968,
+    "600150e03a36df38a1f6bb399e703a01bd7753dac529324b4f8f5db3d74ef776": 1796659525.141196,
+    "d454afafb4ce436155ea758dcbffb011b02715c7ef615dde9f9e4ed168c95a0b": 1796659525.141196,
+    "cdb9fbfaefdc99e5d155e43114e2e34e3703656eb575d76308ec32669f882d7e": 1796659525.141196,
+    "fd6a496c77aed6df4e4a31eb057e0f3ef5990cbdd6e9abd4d0d439cb85a4d2ab": 1796659525.141196,
+    "b7cfefeeb7e3c771d9205f50a67b1f0ff02a600703f385cad3f729907502ed42": 1796659525.141196,
+    "5829371a5a4c6b636b807ea43bf79ea8c3e413e22f797b305e654045fa48b9c0": 1796659525.141196,
+    "d2258beb4d0cbc240fa87b7d38afea5323136620e6b335f6714887a1760bda29": 1796659525.141196,
+    "c0e96f369eda0ed7e3bb6982e11b56da16a0bb4641075edc4a5eebdb47a0ee94": 1796659525.141196,
+    "3f0a42f4379a612d5479cb58fbd40d757a51b46df8aa41fdbeabdfd30c4bab18": 1796659525.141196,
+    "d6626cd0d0c6764152865773e031f070a78fd8af5efac29c7d62f4d32760819e": 1796659525.141196,
+    "921e5af8632fb57ee762b3389d92a32c0b7a4608d63842ea4e43a1407ad16f5c": 1796659525.141196,
+    "3df552f6cc4b6b8621180bfd72dbd00781658c530828be90e9f67250402aafd2": 1796659525.141196
   },
-  "digest": [
-    {
-      "id": "0cf398d9fbc5152fa322f00aece0b808f4a090b67f74f50d674aa637485bbf47",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "at": 1796577130.255466,
-      "priority": 1
-    },
-    {
-      "id": "d3fad4780a68f20e2e2c50ff839c27627cc258cefcdbe27b16aacd3166148263",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "at": 1796599488.679968,
-      "priority": 1
-    },
-    {
-      "id": "35f74626707a83ed737a0c5672ccc5a86a2981102b60051e57185567836301c8",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "at": 1796599488.679968,
-      "priority": 1
-    },
-    {
-      "id": "02872656f0c6e5a2b4f41345854c17fd0efc4f2694016d0c60c023b7e2b46c3e",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "at": 1796599488.679968,
-      "priority": 1
-    },
-    {
-      "id": "e03176974b89257e3629581095681c41d028622c8b150c894b20941462d9b556",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "at": 1796599488.679968,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-06",
+  "digest": [],
+  "last_digest": "2026-12-07",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
@@ -3085,6 +3056,10 @@
     "CVE-2026-18543": {
       "score": 9.3,
       "at": 1796379151.3533468
+    },
+    "CVE-2026-129817": {
+      "score": 9.8,
+      "at": 1796659533.7883596
     }
   }
 }
