@@ -2749,75 +2749,21 @@
     "dc232a80ca7296d43270557e2abb8a1336c937397caec156239b696e3382218b": 1796705998.67915,
     "55ffab85871884c2bbe3f9685bee78c797e4662786e92edf1e5ff1b0568cd942": 1796705998.67915,
     "dc6947a4c9edfad4ead196499c189ae2b0d4ad4928624ff651ca6a6d433a34ce": 1796705998.67915,
-    "kev:CVE-2026-145693": 1796705998.67915
+    "kev:CVE-2026-145693": 1796705998.67915,
+    "4a6061019dafb74378528d4cc8ccfcf129cf889952e39fe8a18fb232ca7e9132": 1796747577.969031,
+    "f41966909a3b93db4b8b700f5891dec868a94c00d877bf03ac689fe363688046": 1796747577.969031,
+    "38797940ac2775eb6e4065dca04dd92a2b4f97cdc6dd68d532655992f00f1909": 1796747577.969031,
+    "61de46433046a2cedf4f0c157deb6b1c3e5abc4b8015375dfab7f784e6dbfe05": 1796747577.969031,
+    "df2f068126bb6a5838f7227c21efb5aa5d20c485c855ede71496dc9997ab06a3": 1796747577.969031,
+    "76645c4e06cfc022fad3ce00f1e8c985444181956d1ee8af60365394a75f99b7": 1796747577.969031,
+    "09b6689aa8de73f1992b1f9ccf076ae260cae8e90e98c74654f5dea519305391": 1796747577.969031,
+    "0a203effa8485facde33646f763ae00c53131f2d261a3cf00b79ee9ab49e8abb": 1796747577.969031,
+    "5370d9bcce9a994e51ba3ae21008ffda2406c0a1e2455af33c1d7c0320d81d58": 1796747577.969031,
+    "954b0a0815b975d6cbbac212d5a02522e22ec28ec84c813ef0ad467710dd4403": 1796747577.969031,
+    "1290c2a083849165cdcb9177180f32f890c5ee83bcd3111b4e4bc222d0386f24": 1796747577.969031
   },
-  "digest": [
-    {
-      "id": "df0fa2f5a0769fb30073aac5200f0f68493fb3d3415d4e89dd6fcade5507f86e",
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "at": 1796705998.67915,
-      "priority": 1
-    },
-    {
-      "id": "711f22e1e9d16fa3d7296e6f5bf8dac14fd01ef2e8f052a1ac849e6dd9387e97",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "at": 1796705998.67915,
-      "priority": 2
-    },
-    {
-      "id": "101b95ef960c0dc2a0aa7b09530e63331b06b2f7712ea490dbd24e046d8dfd2d",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "at": 1796705998.67915,
-      "priority": 1
-    },
-    {
-      "id": "0112e441750c3d8f9c89b428aef9353063fa71df11c92d6c77342d752294bbaa",
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "at": 1796705998.67915,
-      "priority": 1
-    },
-    {
-      "id": "c815fd98dfa6fcc18e8dc54f3313f92bfd8e0f346e95d7376f1703bf33701dea",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "at": 1796705998.67915,
-      "priority": 1
-    },
-    {
-      "id": "dc232a80ca7296d43270557e2abb8a1336c937397caec156239b696e3382218b",
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "at": 1796705998.67915,
-      "priority": 1
-    },
-    {
-      "id": "55ffab85871884c2bbe3f9685bee78c797e4662786e92edf1e5ff1b0568cd942",
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "at": 1796705998.67915,
-      "priority": 1
-    },
-    {
-      "id": "dc6947a4c9edfad4ead196499c189ae2b0d4ad4928624ff651ca6a6d433a34ce",
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "at": 1796705998.67915,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-07",
+  "digest": [],
+  "last_digest": "2026-12-08",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
