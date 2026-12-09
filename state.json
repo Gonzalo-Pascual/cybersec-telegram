@@ -2773,115 +2773,25 @@
     "48ccb1393798dbfa1fd3d444e96d1ca827d3f368f351c23224e5765bcea2e2f2": 1796781950.58008,
     "0c53fd71d4372ad922c97e4cff6065e9e3414e2baf2bbbd00afb68b2848d8174": 1796781950.58008,
     "54488a7e58c75c305f525a0ec86d22ec1b916666dc433716b0a3e1103647e0dc": 1796781950.58008,
-    "796a993d1f408db4e3c39b18627a8046e6377b719ca2b85d9a78138e1335ed2d": 1796781950.58008
+    "796a993d1f408db4e3c39b18627a8046e6377b719ca2b85d9a78138e1335ed2d": 1796781950.58008,
+    "3d1a15084167c9105414c32e5522ae313c796379a3c9b5407120b86c054941a9": 1796827688.045386,
+    "73ec8da6d15d4e24414c02d1f6dd72a85e6e8e20c33601cb58f05402359c2bb7": 1796827688.045386,
+    "29954a666648da5ab237bdc7d8bdd947ead84f5079762411c1de0bd5d17daafc": 1796827688.045386,
+    "e9b060b81bd66092ef6b9e6d7ebfd2777a69a7e930042b7af202b1804286908a": 1796827688.045386,
+    "34060751750f9fd4c5ccc88cbca87809670f4ca11c85dbf2a8c21428a69fb635": 1796827688.045386,
+    "eb9796d8b78ffafbc3f8af3853a8022b2fea1861ce19c15310b0a24319cee535": 1796827688.045386,
+    "8272db5ee72145d09afefcc0be7883dc92296ba4e2bfa4b018467bb3a4c193ef": 1796827688.045386,
+    "22206ba6860957678173a223987910a01e3e6ca2cd2a1b303c41e87a188efa16": 1796827688.045386,
+    "62fc0d7a52907cf064e87b445b6f0ff10ac44f0b0a8acf0bcdf3e295efe35f50": 1796827688.045386,
+    "f8e6f33f41ab07e0ed2154707e042e466c5cd24404b5ec91c7ce55837797a06a": 1796827688.045386,
+    "3147786b49417df6b460b5d1d23f42f1a0732ce98d5f225bc00b9b4b58eab2ee": 1796827688.045386,
+    "c02e2a3cfcdf4aef1215782fbe78d673572d24285173fafde9de21eea86c0ec5": 1796827688.045386,
+    "c11c019751d068355ca75b81a03db6c4f4fb66762da85299f6818b218beaa871": 1796827688.045386,
+    "ca232dd4bc023dac8c5dd3f4e6048004e6a9f79d4aa2bcdf837474da2fef77ba": 1796827688.045386,
+    "af3012f1bfb735524f2f8c8a5dfeff58d01263a0ca2e161d0afd7760de3e2ade": 1796827688.045386
   },
-  "digest": [
-    {
-      "id": "7a921ba650120b0b36d673f9639d2f870e3ed60a714759311dc2ded0e799a8ea",
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "at": 1796781950.58008,
-      "priority": 1
-    },
-    {
-      "id": "439ef9869d19f20848b7f0a4246d0c9957705edd89b4ada82daaaa7831766f64",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "at": 1796781950.58008,
-      "priority": 1
-    },
-    {
-      "id": "5499cf4dfd2138d0fc7203cc9b567ab6bd437a3a20ee2cd827efc7027ba8b20b",
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "at": 1796781950.58008,
-      "priority": 1
-    },
-    {
-      "id": "fb43ec5a267209f82e90c89f3713d4f08c0157e245a0b9441c919464d81d0e0d",
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "at": 1796781950.58008,
-      "priority": 2
-    },
-    {
-      "id": "6c11ca50c6381292af9c8c22897c9d29257bc3143049590d30b7b890fd3dccda",
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "at": 1796781950.58008,
-      "priority": 2
-    },
-    {
-      "id": "f020758d3aea308dcb46440064d2f7ffde84cd17576dde1f5423b82eb225b6de",
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "at": 1796781950.58008,
-      "priority": 1
-    },
-    {
-      "id": "1277b57a565cfee0aeb987c37d5363b4c7436719e3dff0d7b55eb4da914d8f55",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "at": 1796781950.58008,
-      "priority": 1
-    },
-    {
-      "id": "6e549f04279fe28e41c38229e62bb7a4f83ddaf943127cc78e1433c28b3c9974",
-      "title": "New macOS malware hides remote access behind virtual display",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "at": 1796781950.58008,
-      "priority": 1
-    },
-    {
-      "id": "2cd0e6ebb03145717f289dcaa45a03e100ef5d8aceab77a6997565e013123222",
-      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-      "at": 1796781950.58008,
-      "priority": 2
-    },
-    {
-      "id": "48ccb1393798dbfa1fd3d444e96d1ca827d3f368f351c23224e5765bcea2e2f2",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "at": 1796781950.58008,
-      "priority": 1
-    },
-    {
-      "id": "0c53fd71d4372ad922c97e4cff6065e9e3414e2baf2bbbd00afb68b2848d8174",
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "at": 1796781950.58008,
-      "priority": 1
-    },
-    {
-      "id": "54488a7e58c75c305f525a0ec86d22ec1b916666dc433716b0a3e1103647e0dc",
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "at": 1796781950.58008,
-      "priority": 1
-    },
-    {
-      "id": "796a993d1f408db4e3c39b18627a8046e6377b719ca2b85d9a78138e1335ed2d",
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "at": 1796781950.58008,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-08",
+  "digest": [],
+  "last_digest": "2026-12-09",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
