@@ -2760,9 +2760,127 @@
     "0a203effa8485facde33646f763ae00c53131f2d261a3cf00b79ee9ab49e8abb": 1796747577.969031,
     "5370d9bcce9a994e51ba3ae21008ffda2406c0a1e2455af33c1d7c0320d81d58": 1796747577.969031,
     "954b0a0815b975d6cbbac212d5a02522e22ec28ec84c813ef0ad467710dd4403": 1796747577.969031,
-    "1290c2a083849165cdcb9177180f32f890c5ee83bcd3111b4e4bc222d0386f24": 1796747577.969031
+    "1290c2a083849165cdcb9177180f32f890c5ee83bcd3111b4e4bc222d0386f24": 1796747577.969031,
+    "7a921ba650120b0b36d673f9639d2f870e3ed60a714759311dc2ded0e799a8ea": 1796781950.58008,
+    "439ef9869d19f20848b7f0a4246d0c9957705edd89b4ada82daaaa7831766f64": 1796781950.58008,
+    "5499cf4dfd2138d0fc7203cc9b567ab6bd437a3a20ee2cd827efc7027ba8b20b": 1796781950.58008,
+    "fb43ec5a267209f82e90c89f3713d4f08c0157e245a0b9441c919464d81d0e0d": 1796781950.58008,
+    "6c11ca50c6381292af9c8c22897c9d29257bc3143049590d30b7b890fd3dccda": 1796781950.58008,
+    "f020758d3aea308dcb46440064d2f7ffde84cd17576dde1f5423b82eb225b6de": 1796781950.58008,
+    "1277b57a565cfee0aeb987c37d5363b4c7436719e3dff0d7b55eb4da914d8f55": 1796781950.58008,
+    "6e549f04279fe28e41c38229e62bb7a4f83ddaf943127cc78e1433c28b3c9974": 1796781950.58008,
+    "2cd0e6ebb03145717f289dcaa45a03e100ef5d8aceab77a6997565e013123222": 1796781950.58008,
+    "48ccb1393798dbfa1fd3d444e96d1ca827d3f368f351c23224e5765bcea2e2f2": 1796781950.58008,
+    "0c53fd71d4372ad922c97e4cff6065e9e3414e2baf2bbbd00afb68b2848d8174": 1796781950.58008,
+    "54488a7e58c75c305f525a0ec86d22ec1b916666dc433716b0a3e1103647e0dc": 1796781950.58008,
+    "796a993d1f408db4e3c39b18627a8046e6377b719ca2b85d9a78138e1335ed2d": 1796781950.58008
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "7a921ba650120b0b36d673f9639d2f870e3ed60a714759311dc2ded0e799a8ea",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "at": 1796781950.58008,
+      "priority": 1
+    },
+    {
+      "id": "439ef9869d19f20848b7f0a4246d0c9957705edd89b4ada82daaaa7831766f64",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "at": 1796781950.58008,
+      "priority": 1
+    },
+    {
+      "id": "5499cf4dfd2138d0fc7203cc9b567ab6bd437a3a20ee2cd827efc7027ba8b20b",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "at": 1796781950.58008,
+      "priority": 1
+    },
+    {
+      "id": "fb43ec5a267209f82e90c89f3713d4f08c0157e245a0b9441c919464d81d0e0d",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "at": 1796781950.58008,
+      "priority": 2
+    },
+    {
+      "id": "6c11ca50c6381292af9c8c22897c9d29257bc3143049590d30b7b890fd3dccda",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "at": 1796781950.58008,
+      "priority": 2
+    },
+    {
+      "id": "f020758d3aea308dcb46440064d2f7ffde84cd17576dde1f5423b82eb225b6de",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "at": 1796781950.58008,
+      "priority": 1
+    },
+    {
+      "id": "1277b57a565cfee0aeb987c37d5363b4c7436719e3dff0d7b55eb4da914d8f55",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "at": 1796781950.58008,
+      "priority": 1
+    },
+    {
+      "id": "6e549f04279fe28e41c38229e62bb7a4f83ddaf943127cc78e1433c28b3c9974",
+      "title": "New macOS malware hides remote access behind virtual display",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "at": 1796781950.58008,
+      "priority": 1
+    },
+    {
+      "id": "2cd0e6ebb03145717f289dcaa45a03e100ef5d8aceab77a6997565e013123222",
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "at": 1796781950.58008,
+      "priority": 2
+    },
+    {
+      "id": "48ccb1393798dbfa1fd3d444e96d1ca827d3f368f351c23224e5765bcea2e2f2",
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "at": 1796781950.58008,
+      "priority": 1
+    },
+    {
+      "id": "0c53fd71d4372ad922c97e4cff6065e9e3414e2baf2bbbd00afb68b2848d8174",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "at": 1796781950.58008,
+      "priority": 1
+    },
+    {
+      "id": "54488a7e58c75c305f525a0ec86d22ec1b916666dc433716b0a3e1103647e0dc",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "at": 1796781950.58008,
+      "priority": 1
+    },
+    {
+      "id": "796a993d1f408db4e3c39b18627a8046e6377b719ca2b85d9a78138e1335ed2d",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "at": 1796781950.58008,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-08",
   "cvss_cache": {
     "CVE-2026-109619": {
