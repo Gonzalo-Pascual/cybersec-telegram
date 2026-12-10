@@ -2812,75 +2812,43 @@
     "kev:CVE-2026-142748": 1796879939.52415,
     "kev:CVE-2026-145717": 1796879939.52415,
     "kev:CVE-2026-144435": 1796879939.52415,
-    "kev:CVE-2026-131530": 1796879939.52415
+    "kev:CVE-2026-131530": 1796879939.52415,
+    "c6eadd5e5510b48f19c125c7cba3c239ff3eda50203bbb7fad8a7166ebd703d1": 1796936622.309868,
+    "c3af994ef02a636be1d44b2e78011d92d391ec1f8769789ff7256bb6c5a576b0": 1796936622.309868,
+    "e366456ed97b257fed12895180e71caf2421f7d2c1a51472b278d8a73d3e9e4e": 1796936622.309868,
+    "2a4219208c63a2ef12abf97a509c3cd8f77fed080cc536568dad17ccc6648003": 1796936622.309868,
+    "748da666260410f3277722664bcc676d3c9154ce28c1ddbcf7a9c0539e457b3d": 1796936622.309868,
+    "988995443b1b44d93c3a5a38832d6330c9f80cfb32e45b33182edcb3440efb10": 1796936622.309868,
+    "6e1bd3a0578425623adb28ce7447cce860a396121b6eae6ac9cec43a45f06371": 1796936622.309868,
+    "56f72be78a405031c69bda88a20acd4c3b35236d645604c549b196fff51bd1b2": 1796936622.309868,
+    "f155af1d7e53a2337b541ebd98de121f0bdd020bc50807120d9c967487c1dc6b": 1796936622.309868,
+    "c8a68255922d8e406d36f0e84deef31b4d6761b6eb93839e6585717097d40239": 1796936622.309868,
+    "2ba66a9b76c7595ea9abee430cf8b8a074445dca07078bc90b1c104e1cda6b03": 1796936622.309868,
+    "af27b333a6008d569fd35e19b8934b1b252286f8a657e725ed7a696cfd862d83": 1796936622.309868,
+    "357ea003d220515b2f0857fa444dfe3e0646ddc8182ceb357a62d4b56a02a9bc": 1796936622.309868,
+    "c24edf531b43a6f727866a8ed1642c66d91efcaffd7be36098766b2e2f4cd374": 1796936622.309868,
+    "689ae45697ca4970a9382f6d5ea37d4eeff06678916cd51ef7d528207999ce31": 1796936622.309868,
+    "e0fa58abc522cbe9b073a987ce00a8d7883e412fc47cd6bee21315a7d201441a": 1796936622.309868,
+    "e245e82d71279f0c0a52acdb6b5ea7a656c08c3e4e764bac53de37776d025af8": 1796936622.309868,
+    "a2ba70d3f87208cf82e9f86fd21124348467f365bff5e4c970a5f16c48b090f7": 1796936622.309868,
+    "35d615a9410c0b338ecb1d4bd5831fd0b60a083e1ab5ec50665c339c20f89a53": 1796936622.309868,
+    "29f1883a60f67bcaf933903aee62b680b48c89b110e15ae527c4ae943aa314d2": 1796936622.309868,
+    "f771279186727ccfaaadd61797b7981502714ec3b13b0a3c08feb17c3ecfb759": 1796936622.309868,
+    "eabe053c776fe2c4de288eaad439959014bd9ffefae5667e1df4b396978707c3": 1796936622.309868,
+    "2096de60ffab39024c9821596f4f306d066eff63ed2824d1d889141a6b6bf086": 1796936622.309868,
+    "0b843e17b804182aed709b7183f131e7c402e6494ddfec92edfce9ef8ae07f1c": 1796936622.309868,
+    "afbc45bd4965fd025ba0dbcbd2e1e06a203551471e0792e2d18640537a80baed": 1796936622.309868,
+    "b4daa7fa37a17520141a65de4fd1e81bdca69eb1db70abeabe29a1373914114e": 1796936622.309868,
+    "fb93c496dabcd3ae4bc26dfbf1270cfd1f6ee54a63976ab79664cbf18ed5fe99": 1796936622.309868,
+    "a107a0dabe0d688ba39212091e4d3bda6b4c2dd91fe8fac712ecbdb89d732632": 1796936622.309868,
+    "587fb64e42c34f1b5504871d44804e2f6a4fccbcc9cb506c54d590af8433c60e": 1796936622.309868,
+    "kev:CVE-2026-136858": 1796936622.309868,
+    "kev:CVE-2026-147577": 1796936622.309868,
+    "kev:CVE-2026-0342": 1796936622.309868,
+    "kev:CVE-2026-105519": 1796936622.309868
   },
-  "digest": [
-    {
-      "id": "1a12be8a38add34d508ac6cb0bbd02ffa98e40a857a2f32b5ae79dc7b55f368c",
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "at": 1796879939.52415,
-      "priority": 1
-    },
-    {
-      "id": "1de441a45514be774d8d53e7a42c4830876bde8291b43ab5f22fa71e7c6ae412",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "at": 1796879939.52415,
-      "priority": 1
-    },
-    {
-      "id": "88ff94ff57b603a8c30ceea8a176bfc99d3ac1831c326cfda79010cd4111cd70",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "at": 1796879939.52415,
-      "priority": 2
-    },
-    {
-      "id": "98eb98fba2dc554606ce463afbbf83e274c13c224a9b29e794e5b1ba127cdba5",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "at": 1796879939.52415,
-      "priority": 2
-    },
-    {
-      "id": "ac1340d2c3fe54a289556220a05407a2d9dd0e08117ce16b6f7b7637353dccc2",
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "at": 1796879939.52415,
-      "priority": 1
-    },
-    {
-      "id": "a9bc0e49aa0698bd6d9c7ab124f5ea27bd34a77aca8cc89108bc8e3b55924a5e",
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "at": 1796879939.52415,
-      "priority": 1
-    },
-    {
-      "id": "d542beefc32733fcea97e69f62a568d878f1113b6b40d6e633ac0e03f06d48a1",
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "at": 1796879939.52415,
-      "priority": 2
-    },
-    {
-      "id": "89acf2e2b802e46918341d3a21f5bb3b907cba99bab60065d7ab95d6d67c3194",
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "at": 1796879939.52415,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-09",
+  "digest": [],
+  "last_digest": "2026-12-10",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
@@ -3205,6 +3173,18 @@
     "CVE-2026-126124": {
       "score": 10.0,
       "at": 1796879961.0200253
+    },
+    "CVE-2026-149138": {
+      "score": 9.1,
+      "at": 1796936627.317103
+    },
+    "CVE-2026-110879": {
+      "score": 9.8,
+      "at": 1796936635.567527
+    },
+    "CVE-2026-145717": {
+      "score": 9.3,
+      "at": 1796936643.4585197
     }
   }
 }
