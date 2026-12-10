@@ -2788,9 +2788,98 @@
     "c02e2a3cfcdf4aef1215782fbe78d673572d24285173fafde9de21eea86c0ec5": 1796827688.045386,
     "c11c019751d068355ca75b81a03db6c4f4fb66762da85299f6818b218beaa871": 1796827688.045386,
     "ca232dd4bc023dac8c5dd3f4e6048004e6a9f79d4aa2bcdf837474da2fef77ba": 1796827688.045386,
-    "af3012f1bfb735524f2f8c8a5dfeff58d01263a0ca2e161d0afd7760de3e2ade": 1796827688.045386
+    "af3012f1bfb735524f2f8c8a5dfeff58d01263a0ca2e161d0afd7760de3e2ade": 1796827688.045386,
+    "4cc57a2df6f45066d08d00ff57302723491d0af2a5d18356bbeb0a72f514cd8e": 1796879939.52415,
+    "8381946ea617028aeaf67d1caa6aad1df58314f0a5eada4c09aef8190beb413c": 1796879939.52415,
+    "9b8055ed4e1cf3c25e6441e501955ca2d658d6ac8111d6626be99bc16ed6a88b": 1796879939.52415,
+    "411a61f890bdaf3993e25801015304d6743eaf19fc6cd7705685a6241b07223d": 1796879939.52415,
+    "192914e7159e7832b083ab41ceb3a323cc5ebafe5d27b2f5568df79baf8c31ca": 1796879939.52415,
+    "b0f23bfc03969d10633a1a2bceabd50efdaee1e0f23962d74bfa44176f72cfd3": 1796879939.52415,
+    "76e3e9efcb8fb4b8d7205ef9a56a968da8c63bfa5538e52c2ba1446159185083": 1796879939.52415,
+    "efd07daf1f8fbd2b16fed25ee08117c5049f4c70f086f87e4ab897df225de64e": 1796879939.52415,
+    "d4d807a649b7e0fb42fe1c0ab25d23f494fab7ca6deac50ca2f1ba39baa39b25": 1796879939.52415,
+    "60819d7a650ded4f5c9f045ff25387a02be13f6ebd2b11b7199131f94ee429ec": 1796879939.52415,
+    "1a12be8a38add34d508ac6cb0bbd02ffa98e40a857a2f32b5ae79dc7b55f368c": 1796879939.52415,
+    "1de441a45514be774d8d53e7a42c4830876bde8291b43ab5f22fa71e7c6ae412": 1796879939.52415,
+    "88ff94ff57b603a8c30ceea8a176bfc99d3ac1831c326cfda79010cd4111cd70": 1796879939.52415,
+    "98eb98fba2dc554606ce463afbbf83e274c13c224a9b29e794e5b1ba127cdba5": 1796879939.52415,
+    "ac1340d2c3fe54a289556220a05407a2d9dd0e08117ce16b6f7b7637353dccc2": 1796879939.52415,
+    "a9bc0e49aa0698bd6d9c7ab124f5ea27bd34a77aca8cc89108bc8e3b55924a5e": 1796879939.52415,
+    "d542beefc32733fcea97e69f62a568d878f1113b6b40d6e633ac0e03f06d48a1": 1796879939.52415,
+    "89acf2e2b802e46918341d3a21f5bb3b907cba99bab60065d7ab95d6d67c3194": 1796879939.52415,
+    "kev:CVE-2026-23871": 1796879939.52415,
+    "kev:CVE-2026-52910": 1796879939.52415,
+    "kev:CVE-2026-142748": 1796879939.52415,
+    "kev:CVE-2026-145717": 1796879939.52415,
+    "kev:CVE-2026-144435": 1796879939.52415,
+    "kev:CVE-2026-131530": 1796879939.52415
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "1a12be8a38add34d508ac6cb0bbd02ffa98e40a857a2f32b5ae79dc7b55f368c",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "at": 1796879939.52415,
+      "priority": 1
+    },
+    {
+      "id": "1de441a45514be774d8d53e7a42c4830876bde8291b43ab5f22fa71e7c6ae412",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "at": 1796879939.52415,
+      "priority": 1
+    },
+    {
+      "id": "88ff94ff57b603a8c30ceea8a176bfc99d3ac1831c326cfda79010cd4111cd70",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "at": 1796879939.52415,
+      "priority": 2
+    },
+    {
+      "id": "98eb98fba2dc554606ce463afbbf83e274c13c224a9b29e794e5b1ba127cdba5",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "at": 1796879939.52415,
+      "priority": 2
+    },
+    {
+      "id": "ac1340d2c3fe54a289556220a05407a2d9dd0e08117ce16b6f7b7637353dccc2",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "at": 1796879939.52415,
+      "priority": 1
+    },
+    {
+      "id": "a9bc0e49aa0698bd6d9c7ab124f5ea27bd34a77aca8cc89108bc8e3b55924a5e",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "at": 1796879939.52415,
+      "priority": 1
+    },
+    {
+      "id": "d542beefc32733fcea97e69f62a568d878f1113b6b40d6e633ac0e03f06d48a1",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "at": 1796879939.52415,
+      "priority": 2
+    },
+    {
+      "id": "89acf2e2b802e46918341d3a21f5bb3b907cba99bab60065d7ab95d6d67c3194",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "at": 1796879939.52415,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-09",
   "cvss_cache": {
     "CVE-2026-109619": {
@@ -2851,7 +2940,7 @@
     },
     "CVE-2026-98432": {
       "score": 9.8,
-      "at": 1793812994.939282
+      "at": 1796879944.0543432
     },
     "CVE-2026-14467": {
       "score": 8.2,
@@ -3108,6 +3197,14 @@
     "CVE-2026-129817": {
       "score": 9.8,
       "at": 1796659533.7883596
+    },
+    "CVE-2026-65184": {
+      "score": 9.8,
+      "at": 1796879952.717686
+    },
+    "CVE-2026-126124": {
+      "score": 10.0,
+      "at": 1796879961.0200253
     }
   }
 }
