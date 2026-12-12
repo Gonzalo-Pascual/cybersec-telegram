@@ -2857,9 +2857,121 @@
     "0f83afb293250916dff646c21c6cf8208cc67a067621f2b0bbaa7aa11147894b": 1796986440.1071,
     "fda4bcc4da95b81394bcc5256fa9682f202a6fa0192d30a8bc2aa0799865650e": 1796986440.1071,
     "4a75b7f84999605625b89315b3c39b1fedaea164bb0f0ff0ca6ecc9988276664": 1796986440.1071,
-    "302020ae0c4482c33647f553c5061a7fccb5cb95b3263cd0ffc65fa202de3a2d": 1796986440.1071
+    "302020ae0c4482c33647f553c5061a7fccb5cb95b3263cd0ffc65fa202de3a2d": 1796986440.1071,
+    "816fd7862cf401403451eaaa276fb6c2f8831ebec0a5ec76d5bb27e53a2d7ec7": 1797048260.768824,
+    "99def24a8bcb61b223720f527cb95d5f238849c602daafd4cdd1f147ab99bc2e": 1797048260.768824,
+    "5ceb57ded3d09be776da1b8887865d6e4e95c5cda85b8619413f48354f5a4d45": 1797048260.768824,
+    "d1ee310343036a9406ce991ea65e90fc2e4db56a637a184819e4c487df62592e": 1797048260.768824,
+    "441f1fd4b21dcfaaca8eb7b469b6fcb854af2a9d4fdd9fe68e3768fe70e10c16": 1797048260.768824,
+    "c00af5ad8a3da2c5871f1dc1e88a25b82969b6089bad7dee833ab12e4ed41620": 1797048260.768824,
+    "baff55fd81bcfd4ad0e7c60fdad40fe677abd6cb197e928641ef693cf1079c42": 1797048260.768824,
+    "2370df545da7403c1f77b75e6fc9d76aa64bcc147c0800d282630b34f272fbca": 1797048260.768824,
+    "4080fae12fb488b9f82fcd88c44ebc79b76af27039a6ac41a8a92804c241612c": 1797048260.768824,
+    "887862941247758fe5fc8d6047330fc5efc1b714ebe6a6a6628914ce55cf9388": 1797048260.768824,
+    "0af53a328d3cde5d5059c84d49107244d52844d5f8e439205b405daf95e90e98": 1797048260.768824,
+    "f345ce6ff99691d46b20f6c99cb65136b5df35f73a5cfbabd0d7e592a921eea6": 1797048260.768824,
+    "dd135a9e72eaff3725af2449c6bc753572699e98fff4f876de1daa4a93dc5c07": 1797048260.768824,
+    "e77b5740daf88df5f9de09ecd35e48de8f852caa6594a0303181ad9728fd46c0": 1797048260.768824,
+    "kev:CVE-2026-140097": 1797048260.768824
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "5ceb57ded3d09be776da1b8887865d6e4e95c5cda85b8619413f48354f5a4d45",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "d1ee310343036a9406ce991ea65e90fc2e4db56a637a184819e4c487df62592e",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "441f1fd4b21dcfaaca8eb7b469b6fcb854af2a9d4fdd9fe68e3768fe70e10c16",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "c00af5ad8a3da2c5871f1dc1e88a25b82969b6089bad7dee833ab12e4ed41620",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "baff55fd81bcfd4ad0e7c60fdad40fe677abd6cb197e928641ef693cf1079c42",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "2370df545da7403c1f77b75e6fc9d76aa64bcc147c0800d282630b34f272fbca",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "4080fae12fb488b9f82fcd88c44ebc79b76af27039a6ac41a8a92804c241612c",
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "887862941247758fe5fc8d6047330fc5efc1b714ebe6a6a6628914ce55cf9388",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "0af53a328d3cde5d5059c84d49107244d52844d5f8e439205b405daf95e90e98",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "f345ce6ff99691d46b20f6c99cb65136b5df35f73a5cfbabd0d7e592a921eea6",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "at": 1797048260.768824,
+      "priority": 2
+    },
+    {
+      "id": "dd135a9e72eaff3725af2449c6bc753572699e98fff4f876de1daa4a93dc5c07",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "at": 1797048260.768824,
+      "priority": 1
+    },
+    {
+      "id": "e77b5740daf88df5f9de09ecd35e48de8f852caa6594a0303181ad9728fd46c0",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "at": 1797048260.768824,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-11",
   "cvss_cache": {
     "CVE-2026-109619": {
@@ -3197,6 +3309,18 @@
     "CVE-2026-145717": {
       "score": 9.3,
       "at": 1796936643.4585197
+    },
+    "CVE-2026-127238": {
+      "score": 9.8,
+      "at": 1797048264.7881489
+    },
+    "CVE-2026-105519": {
+      "score": 8.1,
+      "at": 1797048273.279816
+    },
+    "CVE-2026-145705": {
+      "score": 7.5,
+      "at": 1797048281.6980746
     }
   }
 }
