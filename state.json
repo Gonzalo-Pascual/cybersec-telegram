@@ -2910,9 +2910,166 @@
     "bb3468fe406882e0fd28174ff0951e2075745f538376c0310e7d171b0882ec5a": 1797323880.709008,
     "73baf658786735aa82ca658f7dd4dd0b5e8e24a7ec98be2f9cf8e979b09035d4": 1797323880.709008,
     "b021605a475f2b1f48cd6a32e5cb23d63cf2a47b40cf250b43c397d8dc5314ab": 1797323880.709008,
-    "76841a3cf9b1ada2994b7c6fb317c587799be5abda0b08858d1cf9a0df55d22f": 1797323880.709008
+    "76841a3cf9b1ada2994b7c6fb317c587799be5abda0b08858d1cf9a0df55d22f": 1797323880.709008,
+    "67b4bfa4d6b5ff785e5c0f9f01be85f15776b2ba3b381bf96e1274f61ad7007b": 1797393435.4462,
+    "76ebebafd823f31cc8e98bded415ae6f6d7c83ef95c362f0d41092debc33abea": 1797393435.4462,
+    "69a3aa86d9b8235dac1cd2d513e45adc4f6f41043e418486a1e5d9bbf0d0a96e": 1797393435.4462,
+    "136659f2e51bfff039e09a0da7e4f552b4a666665ffcf70d1949524be9697947": 1797393435.4462,
+    "184b8e0be121c4710d4bc324dff8c80fbe6f7d9b203eb3722156b091fa48e282": 1797393435.4462,
+    "cfa7179f59ec57f0f2c0e8fbe08e0e0acd7d363cae627768e5b7bb920bb618f8": 1797393435.4462,
+    "c8bc2206910cd2a81a5913c30d9658789f136b6f6b175e2f76c3b66e33f61443": 1797393435.4462,
+    "efeb9d77002c7f915f7ea66e294dd6e1786b9ea2677760f9c0fb8d70e502b983": 1797393435.4462,
+    "17d1022014b81a8858eba21554daad8c4fb5de3d41e33c1885a8260f1ea3295f": 1797393435.4462,
+    "227cdb159159a5ba613e153e21b5df8855a2c4e946c72f512882b7f615c6f32b": 1797393435.4462,
+    "85ef82aae5ff377d56e54416fa40cef21b60baec30304c676a4f8feba19c8de1": 1797393435.4462,
+    "f6d211a75dcc28620f0c636729c81eedb8cdc2400170cf4d2a6de8cba528b294": 1797393435.4462,
+    "68cedd40dccfba3aefff7c2a521f3d99bb93e99bf0bd0e00ca85f923eabe2c36": 1797393435.4462,
+    "61b66ef1350476e0d9fa1713a89bd44396fb1f836bae490a496e0f4fcad8027a": 1797393435.4462,
+    "19a7af13313aead3b6bf5baf1ab5adb28bcb7c86a8f556e883361e1d9e2aef4f": 1797393435.4462,
+    "3322b4797789cb4215670917287a26c06a086f63cf6e71fa7cce85749f0d1528": 1797393435.4462,
+    "87f3735ea4339ac2eb065073e79fdab1a221aed9e13c2c53d8e83a7b9565601b": 1797393435.4462,
+    "7a03826b3acba92ef510371bed37c79ff5e8b2f257e30b35ca58f2152eca83ff": 1797393435.4462,
+    "kev:CVE-2026-142119": 1797393435.4462,
+    "kev:CVE-2026-123903": 1797393435.4462
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "76ebebafd823f31cc8e98bded415ae6f6d7c83ef95c362f0d41092debc33abea",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "69a3aa86d9b8235dac1cd2d513e45adc4f6f41043e418486a1e5d9bbf0d0a96e",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "136659f2e51bfff039e09a0da7e4f552b4a666665ffcf70d1949524be9697947",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "184b8e0be121c4710d4bc324dff8c80fbe6f7d9b203eb3722156b091fa48e282",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "cfa7179f59ec57f0f2c0e8fbe08e0e0acd7d363cae627768e5b7bb920bb618f8",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "c8bc2206910cd2a81a5913c30d9658789f136b6f6b175e2f76c3b66e33f61443",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "efeb9d77002c7f915f7ea66e294dd6e1786b9ea2677760f9c0fb8d70e502b983",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "17d1022014b81a8858eba21554daad8c4fb5de3d41e33c1885a8260f1ea3295f",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "227cdb159159a5ba613e153e21b5df8855a2c4e946c72f512882b7f615c6f32b",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "at": 1797393435.4462,
+      "priority": 2
+    },
+    {
+      "id": "85ef82aae5ff377d56e54416fa40cef21b60baec30304c676a4f8feba19c8de1",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "f6d211a75dcc28620f0c636729c81eedb8cdc2400170cf4d2a6de8cba528b294",
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "68cedd40dccfba3aefff7c2a521f3d99bb93e99bf0bd0e00ca85f923eabe2c36",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "61b66ef1350476e0d9fa1713a89bd44396fb1f836bae490a496e0f4fcad8027a",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "19a7af13313aead3b6bf5baf1ab5adb28bcb7c86a8f556e883361e1d9e2aef4f",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "3322b4797789cb4215670917287a26c06a086f63cf6e71fa7cce85749f0d1528",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "87f3735ea4339ac2eb065073e79fdab1a221aed9e13c2c53d8e83a7b9565601b",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "at": 1797393435.4462,
+      "priority": 1
+    },
+    {
+      "id": "7a03826b3acba92ef510371bed37c79ff5e8b2f257e30b35ca58f2152eca83ff",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "at": 1797393435.4462,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-15",
   "cvss_cache": {
     "CVE-2026-109619": {
@@ -3278,6 +3435,10 @@
     "CVE-2026-132146": {
       "score": null,
       "at": 1797323889.3452332
+    },
+    "CVE-2026-133722": {
+      "score": 7.1,
+      "at": 1797393440.0277205
     }
   }
 }
