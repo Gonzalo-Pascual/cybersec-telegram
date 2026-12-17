@@ -3020,7 +3020,10 @@
     "5a32e0599a448bb2cdde8d36c371e1c0f5df61dfdcb6a99fc113b5950e89a0e3": 1797537810.077469,
     "fc5ae955c01bfcb73b389549dd4c429952210f593e3f2d09a804c481cc3e42e0": 1797537810.077469,
     "kev:CVE-2026-151754": 1797537810.077469,
-    "kev:CVE-2026-154269": 1797537810.077469
+    "kev:CVE-2026-154269": 1797537810.077469,
+    "db554990121201c416ede0cc692b39d2f487cea39f7590ba21b6112f0ad2ae9b": 1797550444.389352,
+    "924b36415a0df253dee4b528f0089c90ac2dd6cd53407e8d6dd2ebe45d005038": 1797550444.389352,
+    "kev:CVE-2026-133146": 1797550444.389352
   },
   "digest": [
     {
@@ -3189,6 +3192,22 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
       "at": 1797537810.077469,
+      "priority": 1
+    },
+    {
+      "id": "db554990121201c416ede0cc692b39d2f487cea39f7590ba21b6112f0ad2ae9b",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "at": 1797550444.389352,
+      "priority": 1
+    },
+    {
+      "id": "924b36415a0df253dee4b528f0089c90ac2dd6cd53407e8d6dd2ebe45d005038",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "at": 1797550444.389352,
       "priority": 1
     }
   ],
