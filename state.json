@@ -2991,9 +2991,169 @@
     "1d1a446da9e49415122a95c18e29691488a2fd73085f48e197eb38b795255255": 1797475889.435792,
     "574185e26396b9b098c4e9a8787b056f8b20814e743599b6cbe089893ec11d1f": 1797498186.870818,
     "57642a61c3b2fe0663652abfea8dd3491fa2a7e99bf56f34f5c11decd65debec": 1797498186.870818,
-    "9da90b43202ae378c14e3f8d395c88efd4ab8f266cb34f98bd33709fe797d03f": 1797498186.870818
+    "9da90b43202ae378c14e3f8d395c88efd4ab8f266cb34f98bd33709fe797d03f": 1797498186.870818,
+    "db07c75627ff47ff0eceab1a92d246bae8b5d4e8180545e811115a98315545ba": 1797522324.296663,
+    "55e6f27329b54d9deeae47c62d53950a908a28d19576b019265f40cc81597913": 1797522324.296663,
+    "bc12075c10caddf13f711bdbaaede8ef57f10c7c0d3a1bf77ad6405c6cb44977": 1797522324.296663,
+    "9d06f8c60b58b7c9061ce1130d8dc090ce194a6173eee74d1926c86d4b3c35cb": 1797522324.296663,
+    "b3e65cc2831e740092161a6c30cb4653189b64f4ed1476ee95ba3f1b62279174": 1797522324.296663,
+    "961f39309b4c4693868bcde13f118054166801c72cc84d52c97494a9567b4dea": 1797522324.296663,
+    "86c5599334296a4feff5c0c8801e4f0185eb5bfd5bcc5ae02fde46bd5dd2dcc5": 1797522324.296663,
+    "bb8225524568e9eb321f87b8f5fb140c8672af3ee49cd454997c6fa572b0b986": 1797522324.296663,
+    "65083f8767a04e5163b84c5926da574204db7770ce99e795cde9edfc4b65bac6": 1797522324.296663,
+    "9957c41fd6ac95dd7af1493181973777ba491f0f27c2c2d951ee064ee5d35212": 1797522324.296663,
+    "b01cf2a4158a6bbae57d3d069cc91cfa1bb68d05cab0ac7bdd4e0fd288847ec7": 1797522324.296663,
+    "65b19979827826a8b8bf4d0f0572c4e982ca830250df4274f72f7ad10f8bf498": 1797522324.296663,
+    "9f65d4fbb2f46320794ae0406e7a445b5ae67620f9048a1499619df33e0f667c": 1797522324.296663,
+    "68c5b393321504f158b27a7f163c8ba965cc900124e7651202050662de6b3d6e": 1797522324.296663,
+    "942ccfae098721b563a170ebc8783d1a4e91bf337a39ba1fd04129c2f911e4da": 1797522324.296663,
+    "80f5922cd41241444f20aef1c96d32df57d482e77f37e71d2d94b3f4ffa6bc54": 1797522324.296663,
+    "8d20b834dd90cf267e3021e38be2248b8864a1e6487e198944d90f2a2b1b7a93": 1797522324.296663,
+    "eca5732aa3bbb2c88fa13770fee9a9ad629fcf6dc03fef7fb5e4d5b08ba2ab26": 1797522324.296663,
+    "f8ecc8050f70401a65ab3b48c33527b9d5a24c1ac62bfedf9c2d2bcf2b71be45": 1797522324.296663,
+    "221ff7fc1f3458144c017658b7e3006044e5f561748ef23152353878adf28462": 1797522324.296663,
+    "dda80d5c7adf28b4ed4f3ba66a6bdb4a19f621a02fbec39d3d96ecea4940776e": 1797522324.296663,
+    "029038febb56900aa8bcbcee013b04a93791813f40626c1496adbbcaaafbfe01": 1797522324.296663,
+    "20c1eab7ae0c92d8a9780f0aaec098f40e7f140e160f10f2dcb7a77131e30bb6": 1797522324.296663
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "86c5599334296a4feff5c0c8801e4f0185eb5bfd5bcc5ae02fde46bd5dd2dcc5",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "bb8225524568e9eb321f87b8f5fb140c8672af3ee49cd454997c6fa572b0b986",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "65083f8767a04e5163b84c5926da574204db7770ce99e795cde9edfc4b65bac6",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "9957c41fd6ac95dd7af1493181973777ba491f0f27c2c2d951ee064ee5d35212",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "b01cf2a4158a6bbae57d3d069cc91cfa1bb68d05cab0ac7bdd4e0fd288847ec7",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "at": 1797522324.296663,
+      "priority": 2
+    },
+    {
+      "id": "65b19979827826a8b8bf4d0f0572c4e982ca830250df4274f72f7ad10f8bf498",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "at": 1797522324.296663,
+      "priority": 2
+    },
+    {
+      "id": "9f65d4fbb2f46320794ae0406e7a445b5ae67620f9048a1499619df33e0f667c",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "68c5b393321504f158b27a7f163c8ba965cc900124e7651202050662de6b3d6e",
+      "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "at": 1797522324.296663,
+      "priority": 2
+    },
+    {
+      "id": "942ccfae098721b563a170ebc8783d1a4e91bf337a39ba1fd04129c2f911e4da",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "80f5922cd41241444f20aef1c96d32df57d482e77f37e71d2d94b3f4ffa6bc54",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "8d20b834dd90cf267e3021e38be2248b8864a1e6487e198944d90f2a2b1b7a93",
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "eca5732aa3bbb2c88fa13770fee9a9ad629fcf6dc03fef7fb5e4d5b08ba2ab26",
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "f8ecc8050f70401a65ab3b48c33527b9d5a24c1ac62bfedf9c2d2bcf2b71be45",
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "221ff7fc1f3458144c017658b7e3006044e5f561748ef23152353878adf28462",
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "dda80d5c7adf28b4ed4f3ba66a6bdb4a19f621a02fbec39d3d96ecea4940776e",
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "at": 1797522324.296663,
+      "priority": 2
+    },
+    {
+      "id": "029038febb56900aa8bcbcee013b04a93791813f40626c1496adbbcaaafbfe01",
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "20c1eab7ae0c92d8a9780f0aaec098f40e7f140e160f10f2dcb7a77131e30bb6",
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "at": 1797522324.296663,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-17",
   "cvss_cache": {
     "CVE-2026-109619": {
@@ -3391,6 +3551,18 @@
     "CVE-2026-142383": {
       "score": 9.8,
       "at": 1797498210.9095304
+    },
+    "CVE-2026-154269": {
+      "score": null,
+      "at": 1797522337.975081
+    },
+    "CVE-2026-10730": {
+      "score": 6.3,
+      "at": 1797522345.1251025
+    },
+    "CVE-2026-137554": {
+      "score": 9.8,
+      "at": 1797522369.931819
     }
   }
 }
