@@ -3014,7 +3014,13 @@
     "221ff7fc1f3458144c017658b7e3006044e5f561748ef23152353878adf28462": 1797522324.296663,
     "dda80d5c7adf28b4ed4f3ba66a6bdb4a19f621a02fbec39d3d96ecea4940776e": 1797522324.296663,
     "029038febb56900aa8bcbcee013b04a93791813f40626c1496adbbcaaafbfe01": 1797522324.296663,
-    "20c1eab7ae0c92d8a9780f0aaec098f40e7f140e160f10f2dcb7a77131e30bb6": 1797522324.296663
+    "20c1eab7ae0c92d8a9780f0aaec098f40e7f140e160f10f2dcb7a77131e30bb6": 1797522324.296663,
+    "667c222a0e7ec46ac30399888accc07096465c0ee6d47ed6bfdc2ffcc2f6f6dc": 1797537810.077469,
+    "7b96472a8c7785406a2a62ff6de7bf504740b409096b2c2c1bb26e696d979854": 1797537810.077469,
+    "5a32e0599a448bb2cdde8d36c371e1c0f5df61dfdcb6a99fc113b5950e89a0e3": 1797537810.077469,
+    "fc5ae955c01bfcb73b389549dd4c429952210f593e3f2d09a804c481cc3e42e0": 1797537810.077469,
+    "kev:CVE-2026-151754": 1797537810.077469,
+    "kev:CVE-2026-154269": 1797537810.077469
   },
   "digest": [
     {
@@ -3151,6 +3157,38 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
       "at": 1797522324.296663,
+      "priority": 1
+    },
+    {
+      "id": "667c222a0e7ec46ac30399888accc07096465c0ee6d47ed6bfdc2ffcc2f6f6dc",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "at": 1797537810.077469,
+      "priority": 1
+    },
+    {
+      "id": "7b96472a8c7785406a2a62ff6de7bf504740b409096b2c2c1bb26e696d979854",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "at": 1797537810.077469,
+      "priority": 1
+    },
+    {
+      "id": "5a32e0599a448bb2cdde8d36c371e1c0f5df61dfdcb6a99fc113b5950e89a0e3",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "at": 1797537810.077469,
+      "priority": 2
+    },
+    {
+      "id": "fc5ae955c01bfcb73b389549dd4c429952210f593e3f2d09a804c481cc3e42e0",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "at": 1797537810.077469,
       "priority": 1
     }
   ],
