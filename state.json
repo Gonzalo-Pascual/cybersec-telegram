@@ -2988,123 +2988,13 @@
     "kev:CVE-2026-131524": 1797460903.120511,
     "kev:CVE-2026-145705": 1797460903.120511,
     "65e761a69ba7c354cfe98a6a784f0c6363eb6d55ea40aa19afb0ccf61cfa2daf": 1797475889.435792,
-    "1d1a446da9e49415122a95c18e29691488a2fd73085f48e197eb38b795255255": 1797475889.435792
+    "1d1a446da9e49415122a95c18e29691488a2fd73085f48e197eb38b795255255": 1797475889.435792,
+    "574185e26396b9b098c4e9a8787b056f8b20814e743599b6cbe089893ec11d1f": 1797498186.870818,
+    "57642a61c3b2fe0663652abfea8dd3491fa2a7e99bf56f34f5c11decd65debec": 1797498186.870818,
+    "9da90b43202ae378c14e3f8d395c88efd4ab8f266cb34f98bd33709fe797d03f": 1797498186.870818
   },
-  "digest": [
-    {
-      "id": "0e46f0679693016735cfa4e1cf77f96cd96c79076c05b7566b794168b39ca978",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "at": 1797460903.120511,
-      "priority": 1
-    },
-    {
-      "id": "0ca0c6033235089aee7cdd7179c87fe2103ab11a0987a60c8e08650bbca3f627",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "at": 1797460903.120511,
-      "priority": 1
-    },
-    {
-      "id": "9d189dcba9c1efb3d9f8724ba8efb6d8a4bf78011f5d3c2fedbe01e282c3be38",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "at": 1797460903.120511,
-      "priority": 1
-    },
-    {
-      "id": "1b05bca28177e3529e44a672d53ce0f269050dbd1f2efd7362c216a65f463c25",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "at": 1797460903.120511,
-      "priority": 2
-    },
-    {
-      "id": "26ad129167ef390eb004ec09b32d953c726e6a88f6561fc991c3d7064adbd1ca",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "at": 1797460903.120511,
-      "priority": 2
-    },
-    {
-      "id": "12686aaac061ec72637cb27554a4cd7d072563161402aec8970c4484f4fe47ea",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "at": 1797460903.120511,
-      "priority": 1
-    },
-    {
-      "id": "4700544123441f84b37c64291e9a6061ebe7e5e0fc963577a96b42b18a22359d",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "at": 1797460903.120511,
-      "priority": 2
-    },
-    {
-      "id": "f047d7be2987f8c1b716808ca2767beef34803d4390780dbdc279e93a0d363bb",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "at": 1797460903.120511,
-      "priority": 1
-    },
-    {
-      "id": "9f1fb5feee9e1a5e5f7f85a3eec14e52a5dbd9268aad7fdfc4b95497c786efa1",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "at": 1797460903.120511,
-      "priority": 2
-    },
-    {
-      "id": "36c7b9082854da28d6c0f56ed6b4c98de46fd5e426a74712b8cdfd39cdcb63bf",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "at": 1797460903.120511,
-      "priority": 2
-    },
-    {
-      "id": "2c28e298760b31056b5cfd38318d8ea608623090cfd63b21749bd15625b6e830",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "at": 1797460903.120511,
-      "priority": 1
-    },
-    {
-      "id": "06f16d0dbfdafb7923ebb580e1e927b96e96b5e7bb63d970cfaa25970e2e9ddb",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "at": 1797460903.120511,
-      "priority": 1
-    },
-    {
-      "id": "41f493b5ad89c1b1178ce23cfed5e3386087324df581845bec6a5073b21762f7",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "at": 1797460903.120511,
-      "priority": 1
-    },
-    {
-      "id": "1d1a446da9e49415122a95c18e29691488a2fd73085f48e197eb38b795255255",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "at": 1797475889.435792,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-16",
+  "digest": [],
+  "last_digest": "2026-12-17",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
@@ -3497,6 +3387,10 @@
     "CVE-2024-38474": {
       "score": 9.8,
       "at": 1797460953.9011414
+    },
+    "CVE-2026-142383": {
+      "score": 9.8,
+      "at": 1797498210.9095304
     }
   }
 }
