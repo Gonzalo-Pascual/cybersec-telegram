@@ -2986,7 +2986,9 @@
     "kev:CVE-2022-0342": 1797460903.120511,
     "kev:CVE-2026-142383": 1797460903.120511,
     "kev:CVE-2026-131524": 1797460903.120511,
-    "kev:CVE-2026-145705": 1797460903.120511
+    "kev:CVE-2026-145705": 1797460903.120511,
+    "65e761a69ba7c354cfe98a6a784f0c6363eb6d55ea40aa19afb0ccf61cfa2daf": 1797475889.435792,
+    "1d1a446da9e49415122a95c18e29691488a2fd73085f48e197eb38b795255255": 1797475889.435792
   },
   "digest": [
     {
@@ -3091,6 +3093,14 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
       "at": 1797460903.120511,
+      "priority": 1
+    },
+    {
+      "id": "1d1a446da9e49415122a95c18e29691488a2fd73085f48e197eb38b795255255",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "at": 1797475889.435792,
       "priority": 1
     }
   ],
