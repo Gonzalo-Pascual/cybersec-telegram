@@ -3029,9 +3029,100 @@
     "3eb773de5fc9780ef0288229525261924f4bc0b9975556268cfef505cda491d8": 1797584057.643411,
     "e14d0157c3d3bedc943754c671b2741db6aa09f3360215cc55c9eedaf6c5f156": 1797584057.643411,
     "73921bb9367403c81fc22ac046182aa811c75ae2f886f3f7411c9faa6cda1396": 1797584057.643411,
-    "07be4e1965f5cfc926a35e93562c9d9e0e4481bdd92871c26195dc7522ae0636": 1797584057.643411
+    "07be4e1965f5cfc926a35e93562c9d9e0e4481bdd92871c26195dc7522ae0636": 1797584057.643411,
+    "d22be5ac60189187ac3c868aeade72c1b7421e519cf194962d76736ad81b137d": 1797608499.25546,
+    "aca6e9ee9eb7d64197fb507b295eaa75f9ca9a8c2bc9f2de79178c0bbe95531f": 1797608499.25546,
+    "a74eeb1dc753b0adaa5066c1ecf66332297ea59e011e2f7cbc286e731ac097f3": 1797608499.25546,
+    "2bef45d1116aa17e768c7ff6461ce6f77561bcb34315edca68fdb03c2d379c17": 1797608499.25546,
+    "d9482212a4c77c31fd8aedf8f3f4deecd0963869a3efd67fa1060a43399dec44": 1797608499.25546,
+    "c3eeb59733827d2df0da8f6ee356a1a0e3a6e879cf0390c02c7b6cb65a542910": 1797608499.25546,
+    "e25852eb64ba3892de98e22903dbd6745a97c1166d7991de091b0ae698a5e71c": 1797608499.25546,
+    "700f144c58c6464c79061f493c9458bd993c4eccb1de426b2b3d7d7fb134ae0c": 1797608499.25546,
+    "02f93669b17a57b86b98655bdf8fc72c4b442a49f970c7997ac4eb743e40e2e2": 1797608499.25546,
+    "561ad88a67b3ec9b865a666f5df23195639450619bb69b8d3188723011255d3b": 1797608499.25546,
+    "656c971fe89b7c91ef1905e6d934d11c8f6c41f02d11b709b27a63363bd17e83": 1797608499.25546,
+    "865022c9b1cfa090d97604afa16a8622cf086397e1b124a2b1d8d47a278893c5": 1797608499.25546,
+    "099892b0aa68e0c12493578771fd535ec0936f7f2ca4bb2f2523d9d05f18e59b": 1797608499.25546,
+    "e2f869bfdf1066387e3a1bfe2a0b710621a499e6878c859fb2dcc85fed16a6ff": 1797608499.25546,
+    "cb57190e450eb21350b622dda5451e6826afd3e631e36c9f29c0fae645864cc4": 1797608499.25546,
+    "996d82ffc6b3c08ab9a4f15a664c9e787872b56d9d47de1b9a37421ec1dc099e": 1797608499.25546,
+    "3ab288ab6b22f48ae6a5c2d2053991549456a1e0bda8f4f4bc9c420e37d52afe": 1797608499.25546,
+    "1f09d8136db6f0534142b4f792c3af598c2684e1a07b2d2831a1ff1671f8376e": 1797608499.25546
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "561ad88a67b3ec9b865a666f5df23195639450619bb69b8d3188723011255d3b",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "at": 1797608499.25546,
+      "priority": 1
+    },
+    {
+      "id": "656c971fe89b7c91ef1905e6d934d11c8f6c41f02d11b709b27a63363bd17e83",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "at": 1797608499.25546,
+      "priority": 1
+    },
+    {
+      "id": "865022c9b1cfa090d97604afa16a8622cf086397e1b124a2b1d8d47a278893c5",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "at": 1797608499.25546,
+      "priority": 1
+    },
+    {
+      "id": "099892b0aa68e0c12493578771fd535ec0936f7f2ca4bb2f2523d9d05f18e59b",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "at": 1797608499.25546,
+      "priority": 1
+    },
+    {
+      "id": "e2f869bfdf1066387e3a1bfe2a0b710621a499e6878c859fb2dcc85fed16a6ff",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "at": 1797608499.25546,
+      "priority": 1
+    },
+    {
+      "id": "cb57190e450eb21350b622dda5451e6826afd3e631e36c9f29c0fae645864cc4",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "at": 1797608499.25546,
+      "priority": 2
+    },
+    {
+      "id": "996d82ffc6b3c08ab9a4f15a664c9e787872b56d9d47de1b9a37421ec1dc099e",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "at": 1797608499.25546,
+      "priority": 1
+    },
+    {
+      "id": "3ab288ab6b22f48ae6a5c2d2053991549456a1e0bda8f4f4bc9c420e37d52afe",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "at": 1797608499.25546,
+      "priority": 2
+    },
+    {
+      "id": "1f09d8136db6f0534142b4f792c3af598c2684e1a07b2d2831a1ff1671f8376e",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "at": 1797608499.25546,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-18",
   "cvss_cache": {
     "CVE-2026-109619": {
@@ -3441,6 +3532,18 @@
     "CVE-2026-137554": {
       "score": 9.8,
       "at": 1797522369.931819
+    },
+    "CVE-2026-127227": {
+      "score": 9.6,
+      "at": 1797608503.6319983
+    },
+    "CVE-2026-149556": {
+      "score": 9.3,
+      "at": 1797608511.9780743
+    },
+    "CVE-2026-125632": {
+      "score": null,
+      "at": 1797608520.4859986
     }
   }
 }
