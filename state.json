@@ -3047,7 +3047,10 @@
     "cb57190e450eb21350b622dda5451e6826afd3e631e36c9f29c0fae645864cc4": 1797608499.25546,
     "996d82ffc6b3c08ab9a4f15a664c9e787872b56d9d47de1b9a37421ec1dc099e": 1797608499.25546,
     "3ab288ab6b22f48ae6a5c2d2053991549456a1e0bda8f4f4bc9c420e37d52afe": 1797608499.25546,
-    "1f09d8136db6f0534142b4f792c3af598c2684e1a07b2d2831a1ff1671f8376e": 1797608499.25546
+    "1f09d8136db6f0534142b4f792c3af598c2684e1a07b2d2831a1ff1671f8376e": 1797608499.25546,
+    "4c7589237a79c41ccf2ef0b56eda67c0ab2e461138aba5fef1cebca6b5135ade": 1797624381.069844,
+    "6d5e46c11d603df042b2917cf1554db3db606160315dc9f7386dc0204886e186": 1797624381.069844,
+    "10b8ccb449f85d56b5a6cbc0ac016e582241c75f5ce6eebe88f1fa057bc338cd": 1797624381.069844
   },
   "digest": [
     {
@@ -3120,6 +3123,30 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
       "at": 1797608499.25546,
+      "priority": 1
+    },
+    {
+      "id": "4c7589237a79c41ccf2ef0b56eda67c0ab2e461138aba5fef1cebca6b5135ade",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "at": 1797624381.069844,
+      "priority": 1
+    },
+    {
+      "id": "6d5e46c11d603df042b2917cf1554db3db606160315dc9f7386dc0204886e186",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "at": 1797624381.069844,
+      "priority": 2
+    },
+    {
+      "id": "10b8ccb449f85d56b5a6cbc0ac016e582241c75f5ce6eebe88f1fa057bc338cd",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "at": 1797624381.069844,
       "priority": 1
     }
   ],
