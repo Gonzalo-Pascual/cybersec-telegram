@@ -3050,7 +3050,20 @@
     "1f09d8136db6f0534142b4f792c3af598c2684e1a07b2d2831a1ff1671f8376e": 1797608499.25546,
     "4c7589237a79c41ccf2ef0b56eda67c0ab2e461138aba5fef1cebca6b5135ade": 1797624381.069844,
     "6d5e46c11d603df042b2917cf1554db3db606160315dc9f7386dc0204886e186": 1797624381.069844,
-    "10b8ccb449f85d56b5a6cbc0ac016e582241c75f5ce6eebe88f1fa057bc338cd": 1797624381.069844
+    "10b8ccb449f85d56b5a6cbc0ac016e582241c75f5ce6eebe88f1fa057bc338cd": 1797624381.069844,
+    "da36c17f244d3296ebeb85dce13a1083b61b321d4e6607ab6e1de65ea5fc22d8": 1797637266.274732,
+    "d76b9078f1681115b79b967998c3951923c479c26e5e73ba8078093421d83163": 1797637266.274732,
+    "e6636420c6767787289146f76230c10cc435353dfac4bab81f072f5624b26740": 1797637266.274732,
+    "kev:CVE-2026-152070": 1797637266.274732,
+    "kev:CVE-2026-152079": 1797637266.274732,
+    "kev:CVE-2026-146888": 1797637266.274732,
+    "kev:CVE-2026-146879": 1797637266.274732,
+    "kev:CVE-2026-146868": 1797637266.274732,
+    "kev:CVE-2026-146859": 1797637266.274732,
+    "kev:CVE-2026-146857": 1797637266.274732,
+    "kev:CVE-2026-155117": 1797637266.274732,
+    "kev:CVE-2026-155111": 1797637266.274732,
+    "kev:CVE-2026-155112": 1797637266.274732
   },
   "digest": [
     {
@@ -3147,6 +3160,30 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
       "at": 1797624381.069844,
+      "priority": 1
+    },
+    {
+      "id": "da36c17f244d3296ebeb85dce13a1083b61b321d4e6607ab6e1de65ea5fc22d8",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "at": 1797637266.274732,
+      "priority": 1
+    },
+    {
+      "id": "d76b9078f1681115b79b967998c3951923c479c26e5e73ba8078093421d83163",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "at": 1797637266.274732,
+      "priority": 1
+    },
+    {
+      "id": "e6636420c6767787289146f76230c10cc435353dfac4bab81f072f5624b26740",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "at": 1797637266.274732,
       "priority": 1
     }
   ],
