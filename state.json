@@ -3063,131 +3063,13 @@
     "kev:CVE-2026-146857": 1797637266.274732,
     "kev:CVE-2026-155117": 1797637266.274732,
     "kev:CVE-2026-155111": 1797637266.274732,
-    "kev:CVE-2026-155112": 1797637266.274732
+    "kev:CVE-2026-155112": 1797637266.274732,
+    "a63800bf6e2b66c838cd801cb66c62ee30783117d382c6924ca15bf864ab1a2e": 1797669563.355411,
+    "d7b427b2e3cf30ea744979b8606a4d551146eec5e2e7c1805e85a8b7285d20de": 1797669563.355411,
+    "a674c62b00592d9b139e37d1028527411ece6beabf5d135e8e84f929a188f394": 1797669563.355411
   },
-  "digest": [
-    {
-      "id": "561ad88a67b3ec9b865a666f5df23195639450619bb69b8d3188723011255d3b",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "at": 1797608499.25546,
-      "priority": 1
-    },
-    {
-      "id": "656c971fe89b7c91ef1905e6d934d11c8f6c41f02d11b709b27a63363bd17e83",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "at": 1797608499.25546,
-      "priority": 1
-    },
-    {
-      "id": "865022c9b1cfa090d97604afa16a8622cf086397e1b124a2b1d8d47a278893c5",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "at": 1797608499.25546,
-      "priority": 1
-    },
-    {
-      "id": "099892b0aa68e0c12493578771fd535ec0936f7f2ca4bb2f2523d9d05f18e59b",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "at": 1797608499.25546,
-      "priority": 1
-    },
-    {
-      "id": "e2f869bfdf1066387e3a1bfe2a0b710621a499e6878c859fb2dcc85fed16a6ff",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "at": 1797608499.25546,
-      "priority": 1
-    },
-    {
-      "id": "cb57190e450eb21350b622dda5451e6826afd3e631e36c9f29c0fae645864cc4",
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "at": 1797608499.25546,
-      "priority": 2
-    },
-    {
-      "id": "996d82ffc6b3c08ab9a4f15a664c9e787872b56d9d47de1b9a37421ec1dc099e",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "at": 1797608499.25546,
-      "priority": 1
-    },
-    {
-      "id": "3ab288ab6b22f48ae6a5c2d2053991549456a1e0bda8f4f4bc9c420e37d52afe",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "at": 1797608499.25546,
-      "priority": 2
-    },
-    {
-      "id": "1f09d8136db6f0534142b4f792c3af598c2684e1a07b2d2831a1ff1671f8376e",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "at": 1797608499.25546,
-      "priority": 1
-    },
-    {
-      "id": "4c7589237a79c41ccf2ef0b56eda67c0ab2e461138aba5fef1cebca6b5135ade",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "at": 1797624381.069844,
-      "priority": 1
-    },
-    {
-      "id": "6d5e46c11d603df042b2917cf1554db3db606160315dc9f7386dc0204886e186",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "at": 1797624381.069844,
-      "priority": 2
-    },
-    {
-      "id": "10b8ccb449f85d56b5a6cbc0ac016e582241c75f5ce6eebe88f1fa057bc338cd",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "at": 1797624381.069844,
-      "priority": 1
-    },
-    {
-      "id": "da36c17f244d3296ebeb85dce13a1083b61b321d4e6607ab6e1de65ea5fc22d8",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "at": 1797637266.274732,
-      "priority": 1
-    },
-    {
-      "id": "d76b9078f1681115b79b967998c3951923c479c26e5e73ba8078093421d83163",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "at": 1797637266.274732,
-      "priority": 1
-    },
-    {
-      "id": "e6636420c6767787289146f76230c10cc435353dfac4bab81f072f5624b26740",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "at": 1797637266.274732,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-18",
+  "digest": [],
+  "last_digest": "2026-12-19",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
