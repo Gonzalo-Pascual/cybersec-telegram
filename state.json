@@ -3070,25 +3070,8 @@
     "347e805f91895546e8c3a336731c29928a344fdcb2df857c8474499f645f980a": 1797706301.851003,
     "04eafb07d06a16e564f32452baf8996e46d09f14100b65e05243776581e24ba3": 1797706301.851003
   },
-  "digest": [
-    {
-      "id": "347e805f91895546e8c3a336731c29928a344fdcb2df857c8474499f645f980a",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "at": 1797706301.851003,
-      "priority": 1
-    },
-    {
-      "id": "04eafb07d06a16e564f32452baf8996e46d09f14100b65e05243776581e24ba3",
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "at": 1797706301.851003,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-19",
+  "digest": [],
+  "last_digest": "2026-12-20",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
