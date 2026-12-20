@@ -3068,9 +3068,19 @@
     "d7b427b2e3cf30ea744979b8606a4d551146eec5e2e7c1805e85a8b7285d20de": 1797669563.355411,
     "a674c62b00592d9b139e37d1028527411ece6beabf5d135e8e84f929a188f394": 1797669563.355411,
     "347e805f91895546e8c3a336731c29928a344fdcb2df857c8474499f645f980a": 1797706301.851003,
-    "04eafb07d06a16e564f32452baf8996e46d09f14100b65e05243776581e24ba3": 1797706301.851003
+    "04eafb07d06a16e564f32452baf8996e46d09f14100b65e05243776581e24ba3": 1797706301.851003,
+    "469500aff114dc91b3c93d18d0dc1aa76ec482fac5d358ec0076e4de953fc80b": 1797781993.241164
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "469500aff114dc91b3c93d18d0dc1aa76ec482fac5d358ec0076e4de953fc80b",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "at": 1797781993.241164,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-20",
   "cvss_cache": {
     "CVE-2026-109619": {
