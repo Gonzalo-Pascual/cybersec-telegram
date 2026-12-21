@@ -3072,9 +3072,146 @@
     "469500aff114dc91b3c93d18d0dc1aa76ec482fac5d358ec0076e4de953fc80b": 1797781993.241164,
     "834d7ba235d31ea32fe8b65b9c93b00eafe72537643083bc36c89e3e55b3b714": 1797845482.779625,
     "c0069ac859c97baa0b4112847114e9f9ec58e85b70bcdeab90cdf558ca1f3c6a": 1797845482.779625,
-    "0170b63dd270cdbd9b318ffce9f9a75304df06fa3165c20554aa3be27128c0ae": 1797845482.779625
+    "0170b63dd270cdbd9b318ffce9f9a75304df06fa3165c20554aa3be27128c0ae": 1797845482.779625,
+    "4146a7d0251ebdc13618f0b9eba3d3207d9f7f9e0e524a7eec83da16ffcb20fa": 1797881027.437996,
+    "803c75d1fb881b5d3fc963df0483138039f88128dc409097e1c06ec92b6030c0": 1797881027.437996,
+    "9dd3a491a29ff3c34dd6b5d285c103dbf3c6470027f308aee35c2c07c589b530": 1797881027.437996,
+    "fba7b09677cf963cd474a2a2d53e8edb5a8359e7800939199bbe22639af8eeb3": 1797881027.437996,
+    "c4054113d2236aa41b3b18e86bdff96336c7b0c86c26114ad21d90abeb7743d5": 1797881027.437996,
+    "cb9a9a1747b1ef9348b22203d9c1e8e6b8850a26e00f438feb2446fd3b4095f0": 1797881027.437996,
+    "350369fba89186392337cbf3432cfbb3203ed4511dc264600c4aa0eac55adae6": 1797881027.437996,
+    "4b22c3c184ab73f96866a20f406b34502c3968414305b89282d763fc2cb896b8": 1797881027.437996,
+    "5dfc6e56a995dd2b1cc3f15e2f6618ff017629fdf6e0a657495140dcd1008b32": 1797881027.437996,
+    "b6f08c216292ca20fe1a1049a997be4b31f06a7154841d43acbd9099b1172d5b": 1797881027.437996,
+    "a52f2d8e7d88850bc6b4981f0e4950cddc7c564983eec049d256fcecd677c9fd": 1797881027.437996,
+    "90aaebbafcec3b3bb299e59671c8c1f672081cdde63f9e88f9e05d30e2f79891": 1797881027.437996,
+    "87345fc841ed0ec40615ab47d38d4aba85b955ba90dfc318ef0899d6ee4f6648": 1797881027.437996,
+    "f6c1801023f747b682c868ec7aba4b6f8ec2f1e0efb50fdcc16730d03fd6a391": 1797881027.437996,
+    "31db05ef1cc7e956f0230ae6b7e10ff8acb947c62b8deb1110d323177cd638d5": 1797881027.437996,
+    "94c9db5c44198a0c00cf1613f05ebd13336df9999c5bee0463efc7e4db330d96": 1797881027.437996
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "803c75d1fb881b5d3fc963df0483138039f88128dc409097e1c06ec92b6030c0",
+      "title": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "9dd3a491a29ff3c34dd6b5d285c103dbf3c6470027f308aee35c2c07c589b530",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "fba7b09677cf963cd474a2a2d53e8edb5a8359e7800939199bbe22639af8eeb3",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "c4054113d2236aa41b3b18e86bdff96336c7b0c86c26114ad21d90abeb7743d5",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "cb9a9a1747b1ef9348b22203d9c1e8e6b8850a26e00f438feb2446fd3b4095f0",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "350369fba89186392337cbf3432cfbb3203ed4511dc264600c4aa0eac55adae6",
+      "title": "European railway operator Eurostar discloses data breach",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "4b22c3c184ab73f96866a20f406b34502c3968414305b89282d763fc2cb896b8",
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "5dfc6e56a995dd2b1cc3f15e2f6618ff017629fdf6e0a657495140dcd1008b32",
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "b6f08c216292ca20fe1a1049a997be4b31f06a7154841d43acbd9099b1172d5b",
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "a52f2d8e7d88850bc6b4981f0e4950cddc7c564983eec049d256fcecd677c9fd",
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "90aaebbafcec3b3bb299e59671c8c1f672081cdde63f9e88f9e05d30e2f79891",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "87345fc841ed0ec40615ab47d38d4aba85b955ba90dfc318ef0899d6ee4f6648",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "at": 1797881027.437996,
+      "priority": 2
+    },
+    {
+      "id": "f6c1801023f747b682c868ec7aba4b6f8ec2f1e0efb50fdcc16730d03fd6a391",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "31db05ef1cc7e956f0230ae6b7e10ff8acb947c62b8deb1110d323177cd638d5",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "94c9db5c44198a0c00cf1613f05ebd13336df9999c5bee0463efc7e4db330d96",
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "at": 1797881027.437996,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-21",
   "cvss_cache": {
     "CVE-2026-109619": {
