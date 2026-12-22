@@ -3094,9 +3094,82 @@
     "01e1206e51b6db55a2b9aacb228d3019a49fac723e84bcf6a5a21314e1b6d720": 1797926577.906646,
     "ed8197cc01d708ab87206278778cefe12946078658ebb96219ae0bc03f5a037a": 1797926577.906646,
     "2116b70fc931da98bdf090b75803081efda79086155db001b7d9669cca146e22": 1797926577.906646,
-    "b53ad94551663f758281a9dea298debe650888fa0675fb6eedcc3d22aab4824a": 1797926577.906646
+    "b53ad94551663f758281a9dea298debe650888fa0675fb6eedcc3d22aab4824a": 1797926577.906646,
+    "6d556bf102644410c4d38dade56155e88e61b83fc1104176a31dea7410e77fa7": 1797954502.164534,
+    "775873819043579c357c2b7a4a487d8373a1511579b598b945081a72cb411a69": 1797954502.164534,
+    "5e4e23b065a0dbbd4d177882f7aea89438a0fd7fe10c4f60ce750ddcb27a1ab3": 1797954502.164534,
+    "76f7887f06f95832c7944fec91ac1d03d4a09c27174d775c79130d3cd9603cb7": 1797954502.164534,
+    "a8c5f708dca8ff1f9ef4337ea2b9bc16e27fbc6c069df28aab7595207cfa080f": 1797954502.164534,
+    "b4a7100bbf34cdf4b81dcc9a9348f5c8ff1a7c7207cd8b09ed69f06f81da3617": 1797954502.164534,
+    "e42735ab76d99bad4b7978ebc61d02a5dcf06e5d2846e5c54511b753b141b19f": 1797954502.164534,
+    "bb71e383e6c518d0d1eb56991e12118cc1ca2a6d112c29ad629d0146def131ac": 1797954502.164534
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "6d556bf102644410c4d38dade56155e88e61b83fc1104176a31dea7410e77fa7",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "at": 1797954502.164534,
+      "priority": 1
+    },
+    {
+      "id": "775873819043579c357c2b7a4a487d8373a1511579b598b945081a72cb411a69",
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "at": 1797954502.164534,
+      "priority": 1
+    },
+    {
+      "id": "5e4e23b065a0dbbd4d177882f7aea89438a0fd7fe10c4f60ce750ddcb27a1ab3",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "at": 1797954502.164534,
+      "priority": 1
+    },
+    {
+      "id": "76f7887f06f95832c7944fec91ac1d03d4a09c27174d775c79130d3cd9603cb7",
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "at": 1797954502.164534,
+      "priority": 1
+    },
+    {
+      "id": "a8c5f708dca8ff1f9ef4337ea2b9bc16e27fbc6c069df28aab7595207cfa080f",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "at": 1797954502.164534,
+      "priority": 1
+    },
+    {
+      "id": "b4a7100bbf34cdf4b81dcc9a9348f5c8ff1a7c7207cd8b09ed69f06f81da3617",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "at": 1797954502.164534,
+      "priority": 1
+    },
+    {
+      "id": "e42735ab76d99bad4b7978ebc61d02a5dcf06e5d2846e5c54511b753b141b19f",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "at": 1797954502.164534,
+      "priority": 1
+    },
+    {
+      "id": "bb71e383e6c518d0d1eb56991e12118cc1ca2a6d112c29ad629d0146def131ac",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "at": 1797954502.164534,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-22",
   "cvss_cache": {
     "CVE-2026-109619": {
