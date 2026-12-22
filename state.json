@@ -3102,7 +3102,16 @@
     "a8c5f708dca8ff1f9ef4337ea2b9bc16e27fbc6c069df28aab7595207cfa080f": 1797954502.164534,
     "b4a7100bbf34cdf4b81dcc9a9348f5c8ff1a7c7207cd8b09ed69f06f81da3617": 1797954502.164534,
     "e42735ab76d99bad4b7978ebc61d02a5dcf06e5d2846e5c54511b753b141b19f": 1797954502.164534,
-    "bb71e383e6c518d0d1eb56991e12118cc1ca2a6d112c29ad629d0146def131ac": 1797954502.164534
+    "bb71e383e6c518d0d1eb56991e12118cc1ca2a6d112c29ad629d0146def131ac": 1797954502.164534,
+    "fc9ef16b05618b9d49d28bfc4dc9fdb2fafb72cf3d45d1ea518f520bbad39080": 1797973552.616046,
+    "5ab1aacd91b8bb5bd289e1139b4298db19c0d1d54c0f027020b5fc9b1064d104": 1797973552.616046,
+    "c85f27fe75840f17f6fe6a724d3cbe415a7aba2b9b4f9dd81ffc69b2a88c646e": 1797973552.616046,
+    "7baabb13b9a5c2c3f3888c872797d08f3cd2a4903f5b74d29771a1f643db54ca": 1797973552.616046,
+    "3aeaf28b7891fb2d2831abb385a57cd841bfbb587046340752085d115ecb64c6": 1797973552.616046,
+    "3fc7e66b764e1c03be225a619f162f8b953143a6c510a10a91b6f7cd7a82714f": 1797973552.616046,
+    "3cee68ad8440659bfe81c813b66a6d5d0f5934024a81546857564bcbb475a404": 1797973552.616046,
+    "kev:CVE-2026-138442": 1797973552.616046,
+    "kev:CVE-2026-145459": 1797973552.616046
   },
   "digest": [
     {
@@ -3167,6 +3176,46 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
       "at": 1797954502.164534,
+      "priority": 1
+    },
+    {
+      "id": "c85f27fe75840f17f6fe6a724d3cbe415a7aba2b9b4f9dd81ffc69b2a88c646e",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "at": 1797973552.616046,
+      "priority": 1
+    },
+    {
+      "id": "7baabb13b9a5c2c3f3888c872797d08f3cd2a4903f5b74d29771a1f643db54ca",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "at": 1797973552.616046,
+      "priority": 2
+    },
+    {
+      "id": "3aeaf28b7891fb2d2831abb385a57cd841bfbb587046340752085d115ecb64c6",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "at": 1797973552.616046,
+      "priority": 1
+    },
+    {
+      "id": "3fc7e66b764e1c03be225a619f162f8b953143a6c510a10a91b6f7cd7a82714f",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "at": 1797973552.616046,
+      "priority": 1
+    },
+    {
+      "id": "3cee68ad8440659bfe81c813b66a6d5d0f5934024a81546857564bcbb475a404",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "at": 1797973552.616046,
       "priority": 1
     }
   ],
@@ -3595,6 +3644,14 @@
     "CVE-2026-155706": {
       "score": 9.2,
       "at": 1797845487.6205773
+    },
+    "CVE-2026-151070": {
+      "score": 9.3,
+      "at": 1797973555.7851405
+    },
+    "CVE-2026-154392": {
+      "score": 9.1,
+      "at": 1797973567.7736146
     }
   }
 }
