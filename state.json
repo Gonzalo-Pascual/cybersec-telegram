@@ -3088,7 +3088,9 @@
     "87345fc841ed0ec40615ab47d38d4aba85b955ba90dfc318ef0899d6ee4f6648": 1797881027.437996,
     "f6c1801023f747b682c868ec7aba4b6f8ec2f1e0efb50fdcc16730d03fd6a391": 1797881027.437996,
     "31db05ef1cc7e956f0230ae6b7e10ff8acb947c62b8deb1110d323177cd638d5": 1797881027.437996,
-    "94c9db5c44198a0c00cf1613f05ebd13336df9999c5bee0463efc7e4db330d96": 1797881027.437996
+    "94c9db5c44198a0c00cf1613f05ebd13336df9999c5bee0463efc7e4db330d96": 1797881027.437996,
+    "70cf7b9c77296e6eac42b009b54ea2bde4ce1937001d2d1d57d73e9b4982e8df": 1797904020.120915,
+    "b3b9a6b879c3e6df97a2af4dd7f138ec1b1a6c7a566d0f03f51d9079a293ddf2": 1797904020.120915
   },
   "digest": [
     {
@@ -3209,6 +3211,22 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
       "at": 1797881027.437996,
+      "priority": 1
+    },
+    {
+      "id": "70cf7b9c77296e6eac42b009b54ea2bde4ce1937001d2d1d57d73e9b4982e8df",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "at": 1797904020.120915,
+      "priority": 1
+    },
+    {
+      "id": "b3b9a6b879c3e6df97a2af4dd7f138ec1b1a6c7a566d0f03f51d9079a293ddf2",
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "at": 1797904020.120915,
       "priority": 1
     }
   ],
