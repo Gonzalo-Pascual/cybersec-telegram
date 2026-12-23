@@ -3126,7 +3126,23 @@
     "5a3f4cd76d5a8d06dfb58ccf60bd707869ac7f742c191c4ed8357fa95cdbc657": 1798038521.748042,
     "9205e56d21d3ce71de6b478c8bfaeb144d2d4c0057fe2a2ca73d6758cc6168bf": 1798038521.748042,
     "d56448287e7b76e6fcf46a7e6453c0fed48d7c44e49a3a67e1c6f9c2ca45cfca": 1798038521.748042,
-    "c8a6a7f218bde83c3dedb3a5b08e99b273596416d8407e8f7ab38175e8568f62": 1798038521.748042
+    "c8a6a7f218bde83c3dedb3a5b08e99b273596416d8407e8f7ab38175e8568f62": 1798038521.748042,
+    "7cd2577e12aed51f094cf7347911dab0075431fba4907d5fb3a857da15cb2215": 1798058408.1,
+    "574084a3e072be37b922c29b8dad1b3700b19e0ab2c7e19c2291026a914cb411": 1798058408.1,
+    "262b7f020cc6d9733de80ebdabe7958f198131d2f38d0ab32089e0fb43ca3a78": 1798058408.1,
+    "924dce8a3837668310707e2bb25e96c2dbfa59e36ef712eda9816bf80af267e3": 1798058408.1,
+    "e34a42d0eeb927dbc0c2b7a2d00b82c40f7e9370270f8ea9fffeffb975aa9e50": 1798058408.1,
+    "befd2f4bef1807fce577474d80017ce69b77f962d8776b67c878adb70a2466ed": 1798058408.1,
+    "81d1646358720f43d179be45183f455fcb1bff5ccd5521279c9bbec02b25b097": 1798058408.1,
+    "be764cb9d5aee9f3d6353240ea379ddf9375cb9a8d471403f24d50a5fdd57fb0": 1798058408.1,
+    "06f657608d49956e0f41c4e0296e0e5152ce4844aaab5d985b05acf9a5b47023": 1798058408.1,
+    "b7e6942010b461c46f3dc5566680a9f7519194324e125c794784053a4ee0385b": 1798058408.1,
+    "38e6436305eb739d7a9b6809cab7070415b82b599ac81e76cf5e4bc43254c38d": 1798058408.1,
+    "21ffa7dd852222f6aeaa705ccd507724fcb9e47bb33639b6e4bb09bc8393fe1f": 1798058408.1,
+    "kev:CVE-2026-156442": 1798058408.1,
+    "kev:CVE-2026-156441": 1798058408.1,
+    "kev:CVE-2026-125615": 1798058408.1,
+    "kev:CVE-2026-144980": 1798058408.1
   },
   "digest": [
     {
@@ -3232,6 +3248,70 @@
       "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
       "at": 1798038521.748042,
       "priority": 1
+    },
+    {
+      "id": "e34a42d0eeb927dbc0c2b7a2d00b82c40f7e9370270f8ea9fffeffb975aa9e50",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "at": 1798058408.1,
+      "priority": 1
+    },
+    {
+      "id": "befd2f4bef1807fce577474d80017ce69b77f962d8776b67c878adb70a2466ed",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "at": 1798058408.1,
+      "priority": 1
+    },
+    {
+      "id": "81d1646358720f43d179be45183f455fcb1bff5ccd5521279c9bbec02b25b097",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "at": 1798058408.1,
+      "priority": 1
+    },
+    {
+      "id": "be764cb9d5aee9f3d6353240ea379ddf9375cb9a8d471403f24d50a5fdd57fb0",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "at": 1798058408.1,
+      "priority": 1
+    },
+    {
+      "id": "06f657608d49956e0f41c4e0296e0e5152ce4844aaab5d985b05acf9a5b47023",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "at": 1798058408.1,
+      "priority": 1
+    },
+    {
+      "id": "b7e6942010b461c46f3dc5566680a9f7519194324e125c794784053a4ee0385b",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "at": 1798058408.1,
+      "priority": 1
+    },
+    {
+      "id": "38e6436305eb739d7a9b6809cab7070415b82b599ac81e76cf5e4bc43254c38d",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "at": 1798058408.1,
+      "priority": 1
+    },
+    {
+      "id": "21ffa7dd852222f6aeaa705ccd507724fcb9e47bb33639b6e4bb09bc8393fe1f",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "at": 1798058408.1,
+      "priority": 2
     }
   ],
   "last_digest": "2026-12-23",
@@ -3667,6 +3747,18 @@
     "CVE-2026-154392": {
       "score": 9.1,
       "at": 1797973567.7736146
+    },
+    "CVE-2026-67470": {
+      "score": 8.8,
+      "at": 1798058417.5913374
+    },
+    "CVE-2026-142621": {
+      "score": 9.2,
+      "at": 1798058425.9773993
+    },
+    "CVE-2026-155101": {
+      "score": 9.3,
+      "at": 1798058434.1317923
     }
   }
 }
