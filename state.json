@@ -3111,7 +3111,9 @@
     "3fc7e66b764e1c03be225a619f162f8b953143a6c510a10a91b6f7cd7a82714f": 1797973552.616046,
     "3cee68ad8440659bfe81c813b66a6d5d0f5934024a81546857564bcbb475a404": 1797973552.616046,
     "kev:CVE-2026-138442": 1797973552.616046,
-    "kev:CVE-2026-145459": 1797973552.616046
+    "kev:CVE-2026-145459": 1797973552.616046,
+    "329d595d44184a284001fac6537e309594537b41cb1cba60aeefee586e304b7d": 1797988940.316115,
+    "89aab692e532c1dec9a252395e8d644f036cc60568acc11e7dd2b7cc35095b1e": 1797988940.316115
   },
   "digest": [
     {
@@ -3216,6 +3218,22 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "at": 1797973552.616046,
+      "priority": 1
+    },
+    {
+      "id": "329d595d44184a284001fac6537e309594537b41cb1cba60aeefee586e304b7d",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "at": 1797988940.316115,
+      "priority": 1
+    },
+    {
+      "id": "89aab692e532c1dec9a252395e8d644f036cc60568acc11e7dd2b7cc35095b1e",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "at": 1797988940.316115,
       "priority": 1
     }
   ],
