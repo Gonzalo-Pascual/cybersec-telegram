@@ -3142,7 +3142,8 @@
     "kev:CVE-2026-156442": 1798058408.1,
     "kev:CVE-2026-156441": 1798058408.1,
     "kev:CVE-2026-125615": 1798058408.1,
-    "kev:CVE-2026-144980": 1798058408.1
+    "kev:CVE-2026-144980": 1798058408.1,
+    "7969560cee89cc47b70ca8f1b3d54ed0c4623c5372686bd9c3851e7d9a7f4b3f": 1798073517.999298
   },
   "digest": [
     {
@@ -3312,6 +3313,14 @@
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
       "at": 1798058408.1,
       "priority": 2
+    },
+    {
+      "id": "7969560cee89cc47b70ca8f1b3d54ed0c4623c5372686bd9c3851e7d9a7f4b3f",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "at": 1798073517.999298,
+      "priority": 1
     }
   ],
   "last_digest": "2026-12-23",
