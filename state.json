@@ -3154,7 +3154,8 @@
     "012b38f548e1ed9a9cc3c140a76368b8d23894560d21fe5905b98e36d3351fb3": 1798123554.966713,
     "b4ac6bc22ced2838d21a78be996aa200c97abb725d465b7706b1c21f00131005": 1798123554.966713,
     "829ed82aa88e9e692e1c2442f6e00a2ece82dfbe4e069aa860eee3261314bab6": 1798123554.966713,
-    "49e8e47fa2615496124068fbb46ebad699981c1e43ca72e7a99b5af4be92f12d": 1798143602.218263
+    "49e8e47fa2615496124068fbb46ebad699981c1e43ca72e7a99b5af4be92f12d": 1798143602.218263,
+    "6d56cdcb4056346e871bee267e628df43885bc5d71ca899501b09e77bbc787a4": 1798158283.652376
   },
   "digest": [
     {
@@ -3163,6 +3164,14 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "at": 1798143602.218263,
+      "priority": 1
+    },
+    {
+      "id": "6d56cdcb4056346e871bee267e628df43885bc5d71ca899501b09e77bbc787a4",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "at": 1798158283.652376,
       "priority": 1
     }
   ],
