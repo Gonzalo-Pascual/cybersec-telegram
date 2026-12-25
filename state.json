@@ -3160,9 +3160,46 @@
     "7f48374878ea96c05c7eaa37bb620ed3661fd27449ad031e31ea673a9e3b08e3": 1798181493.688954,
     "458e307c55cebfe7ad5f0ccede9547f078abd56313d20bd67f97c23c9a05b350": 1798208739.318538,
     "3e35aada0aca95d2ffc76482ef253fe3247e36af758371abf40e3c7b32786ffd": 1798208739.318538,
-    "bedba115fb9adb298d646fe9aab9b6fd90fdb91167dbd966c55baac2768ff38d": 1798208739.318538
+    "bedba115fb9adb298d646fe9aab9b6fd90fdb91167dbd966c55baac2768ff38d": 1798208739.318538,
+    "b729a84bf4dda9c6be956ba1dc4052ddff228a9c957dbc651edc423179042f9d": 1798229005.413458,
+    "56e514f32d4535f94adae20d9de1ddc2d9b3c2d1fa187b09c79714425442869a": 1798229005.413458,
+    "14b26c375c98dba5350a8bc4780ee636338c874f5f447e7c64446ce2904357bd": 1798229005.413458,
+    "d1013641fd7e0b74e548ffb42120db60e7388cc6407d24dc9f1c724089116ab4": 1798229005.413458
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "b729a84bf4dda9c6be956ba1dc4052ddff228a9c957dbc651edc423179042f9d",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "at": 1798229005.413458,
+      "priority": 2
+    },
+    {
+      "id": "56e514f32d4535f94adae20d9de1ddc2d9b3c2d1fa187b09c79714425442869a",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "at": 1798229005.413458,
+      "priority": 2
+    },
+    {
+      "id": "14b26c375c98dba5350a8bc4780ee636338c874f5f447e7c64446ce2904357bd",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "at": 1798229005.413458,
+      "priority": 1
+    },
+    {
+      "id": "d1013641fd7e0b74e548ffb42120db60e7388cc6407d24dc9f1c724089116ab4",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "at": 1798229005.413458,
+      "priority": 2
+    }
+  ],
   "last_digest": "2026-12-25",
   "cvss_cache": {
     "CVE-2026-109619": {
