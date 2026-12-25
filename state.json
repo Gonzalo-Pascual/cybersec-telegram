@@ -3155,7 +3155,9 @@
     "b4ac6bc22ced2838d21a78be996aa200c97abb725d465b7706b1c21f00131005": 1798123554.966713,
     "829ed82aa88e9e692e1c2442f6e00a2ece82dfbe4e069aa860eee3261314bab6": 1798123554.966713,
     "49e8e47fa2615496124068fbb46ebad699981c1e43ca72e7a99b5af4be92f12d": 1798143602.218263,
-    "6d56cdcb4056346e871bee267e628df43885bc5d71ca899501b09e77bbc787a4": 1798158283.652376
+    "6d56cdcb4056346e871bee267e628df43885bc5d71ca899501b09e77bbc787a4": 1798158283.652376,
+    "2b684233bfb4dff010360559bfcf07f494c91525cdcaedee77d76dfc460bf958": 1798181493.688954,
+    "7f48374878ea96c05c7eaa37bb620ed3661fd27449ad031e31ea673a9e3b08e3": 1798181493.688954
   },
   "digest": [
     {
@@ -3173,6 +3175,22 @@
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "at": 1798158283.652376,
       "priority": 1
+    },
+    {
+      "id": "2b684233bfb4dff010360559bfcf07f494c91525cdcaedee77d76dfc460bf958",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "at": 1798181493.688954,
+      "priority": 2
+    },
+    {
+      "id": "7f48374878ea96c05c7eaa37bb620ed3661fd27449ad031e31ea673a9e3b08e3",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "at": 1798181493.688954,
+      "priority": 2
     }
   ],
   "last_digest": "2026-12-24",
