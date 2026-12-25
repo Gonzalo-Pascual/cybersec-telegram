@@ -3164,7 +3164,8 @@
     "b729a84bf4dda9c6be956ba1dc4052ddff228a9c957dbc651edc423179042f9d": 1798229005.413458,
     "56e514f32d4535f94adae20d9de1ddc2d9b3c2d1fa187b09c79714425442869a": 1798229005.413458,
     "14b26c375c98dba5350a8bc4780ee636338c874f5f447e7c64446ce2904357bd": 1798229005.413458,
-    "d1013641fd7e0b74e548ffb42120db60e7388cc6407d24dc9f1c724089116ab4": 1798229005.413458
+    "d1013641fd7e0b74e548ffb42120db60e7388cc6407d24dc9f1c724089116ab4": 1798229005.413458,
+    "5e3b425ae8ac1d1b9533d8c2eb8881869c39a2e0d63ba4b9a6420dad4f06f4c4": 1798242797.585401
   },
   "digest": [
     {
@@ -3198,6 +3199,14 @@
       "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "at": 1798229005.413458,
       "priority": 2
+    },
+    {
+      "id": "5e3b425ae8ac1d1b9533d8c2eb8881869c39a2e0d63ba4b9a6420dad4f06f4c4",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "at": 1798242797.585401,
+      "priority": 1
     }
   ],
   "last_digest": "2026-12-25",
