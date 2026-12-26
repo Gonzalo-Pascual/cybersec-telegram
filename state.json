@@ -3167,9 +3167,37 @@
     "d1013641fd7e0b74e548ffb42120db60e7388cc6407d24dc9f1c724089116ab4": 1798229005.413458,
     "5e3b425ae8ac1d1b9533d8c2eb8881869c39a2e0d63ba4b9a6420dad4f06f4c4": 1798242797.585401,
     "7df8a4c19236e60039a313c4e88fd497c237f2d9226080d87f3915ed18fdba8f": 1798286172.353261,
-    "62187b5f6d3cd18fca222d7a07ca1e55a37a38320f836e3250b6bf28b985690e": 1798286172.353261
+    "62187b5f6d3cd18fca222d7a07ca1e55a37a38320f836e3250b6bf28b985690e": 1798286172.353261,
+    "66975f5b429a1bdb3f0180d867b187a3fbc091c8646ec12eaffc19abb88276c8": 1798306592.821208,
+    "919d10e356040b4dc792c1e1d405b96e27075dc663fcc66e939f6b2eb80fc731": 1798306592.821208,
+    "66ad7c6c0b3c067456ca621d5a64877662d6647c6c250fb2db014cd80564998e": 1798306592.821208
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "66975f5b429a1bdb3f0180d867b187a3fbc091c8646ec12eaffc19abb88276c8",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "at": 1798306592.821208,
+      "priority": 1
+    },
+    {
+      "id": "919d10e356040b4dc792c1e1d405b96e27075dc663fcc66e939f6b2eb80fc731",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "at": 1798306592.821208,
+      "priority": 1
+    },
+    {
+      "id": "66ad7c6c0b3c067456ca621d5a64877662d6647c6c250fb2db014cd80564998e",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "at": 1798306592.821208,
+      "priority": 2
+    }
+  ],
   "last_digest": "2026-12-26",
   "cvss_cache": {
     "CVE-2026-109619": {
