@@ -3172,33 +3172,8 @@
     "919d10e356040b4dc792c1e1d405b96e27075dc663fcc66e939f6b2eb80fc731": 1798306592.821208,
     "66ad7c6c0b3c067456ca621d5a64877662d6647c6c250fb2db014cd80564998e": 1798306592.821208
   },
-  "digest": [
-    {
-      "id": "66975f5b429a1bdb3f0180d867b187a3fbc091c8646ec12eaffc19abb88276c8",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "at": 1798306592.821208,
-      "priority": 1
-    },
-    {
-      "id": "919d10e356040b4dc792c1e1d405b96e27075dc663fcc66e939f6b2eb80fc731",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "at": 1798306592.821208,
-      "priority": 1
-    },
-    {
-      "id": "66ad7c6c0b3c067456ca621d5a64877662d6647c6c250fb2db014cd80564998e",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "at": 1798306592.821208,
-      "priority": 2
-    }
-  ],
-  "last_digest": "2026-12-26",
+  "digest": [],
+  "last_digest": "2026-12-27",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
