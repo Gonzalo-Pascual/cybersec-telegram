@@ -3172,27 +3172,15 @@
     "919d10e356040b4dc792c1e1d405b96e27075dc663fcc66e939f6b2eb80fc731": 1798306592.821208,
     "66ad7c6c0b3c067456ca621d5a64877662d6647c6c250fb2db014cd80564998e": 1798306592.821208,
     "3b6497550e69261e92e0e49f40c3a703e9ff7ca131797c71f04ca31b5f9fbc2d": 1798397286.707688,
-    "d274e5e6e501b09d88bff95309ca0c161a73b52f094e3663ed4eca562132dadc": 1798397286.707688
+    "d274e5e6e501b09d88bff95309ca0c161a73b52f094e3663ed4eca562132dadc": 1798397286.707688,
+    "8c0f842b2e5c058c6098af5d7d6b42c8b2b9a0d3fffcf411c35be1e31580d80d": 1798452892.49177,
+    "20649f4b0685099b8284773de1ddc09d3924838a7dcf6b2c5b209251a163b93d": 1798452892.49177,
+    "e0ea9f4d259bba85471c8a140e007557dea8cb376c4c5b7681bcd68e393ccdd9": 1798452892.49177,
+    "d2b10d5559d31dca0322dfe1b99cbf1fa6930f9e828b20a6ac6c234a86971855": 1798452892.49177,
+    "08f308c17e74f32b68d8f4b6dad3b37334361e97a994382e75009df6eb7a540e": 1798452892.49177
   },
-  "digest": [
-    {
-      "id": "3b6497550e69261e92e0e49f40c3a703e9ff7ca131797c71f04ca31b5f9fbc2d",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "at": 1798397286.707688,
-      "priority": 1
-    },
-    {
-      "id": "d274e5e6e501b09d88bff95309ca0c161a73b52f094e3663ed4eca562132dadc",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "at": 1798397286.707688,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-27",
+  "digest": [],
+  "last_digest": "2026-12-28",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
