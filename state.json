@@ -3177,9 +3177,112 @@
     "20649f4b0685099b8284773de1ddc09d3924838a7dcf6b2c5b209251a163b93d": 1798452892.49177,
     "e0ea9f4d259bba85471c8a140e007557dea8cb376c4c5b7681bcd68e393ccdd9": 1798452892.49177,
     "d2b10d5559d31dca0322dfe1b99cbf1fa6930f9e828b20a6ac6c234a86971855": 1798452892.49177,
-    "08f308c17e74f32b68d8f4b6dad3b37334361e97a994382e75009df6eb7a540e": 1798452892.49177
+    "08f308c17e74f32b68d8f4b6dad3b37334361e97a994382e75009df6eb7a540e": 1798452892.49177,
+    "4a82108abe9f8b31d40d12e910e914616c5a653deee645c9ccd285e76ace6fae": 1798491324.343238,
+    "e99a85fba9d38e8c750aecb7f59edb9848f273a1cae1d6fedc1ed6cba72fb07c": 1798491324.343238,
+    "0cbcde7e6d00434b6e987bb6d050c969255b3e1ae4cd6ccb398a852fa069a07a": 1798491324.343238,
+    "a382d2044d37302aa09d919d57f3d8666815fd4227447c681a36338d729b7bdd": 1798491324.343238,
+    "0b3cb9cf2ed1564e58ee5a887328147c4814d2a0d68abbc9ca2913c5827b41a5": 1798491324.343238,
+    "747c3fec4270456332af464e344e984a762c21bd9b4e3b9ce0efc70ae9da03cd": 1798491324.343238,
+    "ab2b4583bc1bc1fbebe2d267c2a08b8daffde019e29f195789ed7d9992c90a1d": 1798491324.343238,
+    "91ed6d6e1fe8ffc77e29a31e74e4eab448c08737fcc3274f4848a4265a89b747": 1798491324.343238,
+    "e2220cb0ea2a47e281997bc11fc9f365a15f7e33edcc5af6cbb7630847b7cbdd": 1798491324.343238,
+    "2b50d5176ae09482477814150d210ac3ff0a98d48dc310550d935b0d3b1ba581": 1798491324.343238,
+    "33459feb159bdaea3aceba9eaf562944abab6a564d12a4805679189e241033fa": 1798491324.343238,
+    "kev:CVE-2026-152654": 1798491324.343238,
+    "kev:CVE-2026-139968": 1798491324.343238,
+    "kev:CVE-2026-155261": 1798491324.343238
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "4a82108abe9f8b31d40d12e910e914616c5a653deee645c9ccd285e76ace6fae",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "at": 1798491324.343238,
+      "priority": 1
+    },
+    {
+      "id": "e99a85fba9d38e8c750aecb7f59edb9848f273a1cae1d6fedc1ed6cba72fb07c",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "at": 1798491324.343238,
+      "priority": 1
+    },
+    {
+      "id": "0cbcde7e6d00434b6e987bb6d050c969255b3e1ae4cd6ccb398a852fa069a07a",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "at": 1798491324.343238,
+      "priority": 2
+    },
+    {
+      "id": "a382d2044d37302aa09d919d57f3d8666815fd4227447c681a36338d729b7bdd",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "at": 1798491324.343238,
+      "priority": 1
+    },
+    {
+      "id": "0b3cb9cf2ed1564e58ee5a887328147c4814d2a0d68abbc9ca2913c5827b41a5",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "at": 1798491324.343238,
+      "priority": 1
+    },
+    {
+      "id": "747c3fec4270456332af464e344e984a762c21bd9b4e3b9ce0efc70ae9da03cd",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "at": 1798491324.343238,
+      "priority": 1
+    },
+    {
+      "id": "ab2b4583bc1bc1fbebe2d267c2a08b8daffde019e29f195789ed7d9992c90a1d",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "at": 1798491324.343238,
+      "priority": 1
+    },
+    {
+      "id": "91ed6d6e1fe8ffc77e29a31e74e4eab448c08737fcc3274f4848a4265a89b747",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "at": 1798491324.343238,
+      "priority": 1
+    },
+    {
+      "id": "e2220cb0ea2a47e281997bc11fc9f365a15f7e33edcc5af6cbb7630847b7cbdd",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "at": 1798491324.343238,
+      "priority": 1
+    },
+    {
+      "id": "2b50d5176ae09482477814150d210ac3ff0a98d48dc310550d935b0d3b1ba581",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "at": 1798491324.343238,
+      "priority": 2
+    },
+    {
+      "id": "33459feb159bdaea3aceba9eaf562944abab6a564d12a4805679189e241033fa",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "at": 1798491324.343238,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-28",
   "cvss_cache": {
     "CVE-2026-109619": {
