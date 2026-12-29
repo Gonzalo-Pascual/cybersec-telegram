@@ -3191,7 +3191,10 @@
     "33459feb159bdaea3aceba9eaf562944abab6a564d12a4805679189e241033fa": 1798491324.343238,
     "kev:CVE-2026-152654": 1798491324.343238,
     "kev:CVE-2026-139968": 1798491324.343238,
-    "kev:CVE-2026-155261": 1798491324.343238
+    "kev:CVE-2026-155261": 1798491324.343238,
+    "553ed204241545a70ff3f729c01e1a2d7aa5e61c7fdad1a75b25ced9b89c4853": 1798515292.552904,
+    "9ea61dba75cd59b1e362a1ec362d9af85fc6426e0d2e614a8f8b965d176f31cb": 1798515292.552904,
+    "452fa9c5dcb9e4ed15abf2f6265e0da67b651135c5b57b1fd5254b4cbf10abd7": 1798515292.552904
   },
   "digest": [
     {
@@ -3280,6 +3283,30 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
       "at": 1798491324.343238,
+      "priority": 1
+    },
+    {
+      "id": "553ed204241545a70ff3f729c01e1a2d7aa5e61c7fdad1a75b25ced9b89c4853",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "at": 1798515292.552904,
+      "priority": 1
+    },
+    {
+      "id": "9ea61dba75cd59b1e362a1ec362d9af85fc6426e0d2e614a8f8b965d176f31cb",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "at": 1798515292.552904,
+      "priority": 1
+    },
+    {
+      "id": "452fa9c5dcb9e4ed15abf2f6265e0da67b651135c5b57b1fd5254b4cbf10abd7",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "at": 1798515292.552904,
       "priority": 1
     }
   ],
