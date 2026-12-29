@@ -3205,9 +3205,113 @@
     "e289575c2fa272a240219543ef30e0d9a40b4590346ceba2acda7a07d1e7366e": 1798544464.763757,
     "0f034264090c0a4c7ee4b086646cccf038d85974ee3cc33131b78a08ef3e0ff0": 1798544464.763757,
     "a2282f42470fdfd0ccb823636291ce8499b16f7c4dac5f0d13d25be19903a991": 1798544464.763757,
-    "a2b48dda423eb41a7ee46fa624b1e09a80d0508eb4d81dfe985703452e7a89cf": 1798544464.763757
+    "a2b48dda423eb41a7ee46fa624b1e09a80d0508eb4d81dfe985703452e7a89cf": 1798544464.763757,
+    "adf025534a373461594e21f770d27031037d66142913c013a4201af9c22a36b2": 1798571497.350374,
+    "ff211dbba8b7cd873ebe9a053ec22e794ef433f807a68faaf79278a5eb6bd775": 1798571497.350374,
+    "6dd48825d085ab4e7aff1b377f2dbbcd30e5365b858cf296064a62244dd51466": 1798571497.350374,
+    "d6bb52d406023154e17941b1eac1e050686db77e89ae2971a26a17650cf426d6": 1798571497.350374,
+    "8522eb66f194ee83cd7c21476bc5b1ad0d7fb47cad97cc3c12a0e9b2523c6c1e": 1798571497.350374,
+    "e84b8aeb2539697bd96812f78920360bc23d46aec7d7b03097b3b72462ceaaa5": 1798571497.350374,
+    "bb8a855b498b36593e3060e5556efd61a63bc2342fed833e69b6e49c877a8277": 1798571497.350374,
+    "e2e66440f265446cea70e950248c98506e1a8737feb184cecafb76cd1ed19f40": 1798571497.350374,
+    "75849833668c5a665d184b4226cd487e4890a88fd81469bf01a6bfb7bb53e266": 1798571497.350374,
+    "16db1502b9cea5c12dc24fed9842150fc493a53872b0e2627bf0811b0445be04": 1798571497.350374,
+    "d44e0099861dc50d875340ef96efffce9ff2cadd2287d575ede0886eb46c2686": 1798571497.350374,
+    "kev:CVE-2026-161211": 1798571497.350374,
+    "kev:CVE-2026-52728": 1798571497.350374,
+    "kev:CVE-2020-15175": 1798571497.350374,
+    "kev:CVE-2026-149358": 1798571497.350374
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "adf025534a373461594e21f770d27031037d66142913c013a4201af9c22a36b2",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "at": 1798571497.350374,
+      "priority": 1
+    },
+    {
+      "id": "ff211dbba8b7cd873ebe9a053ec22e794ef433f807a68faaf79278a5eb6bd775",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "at": 1798571497.350374,
+      "priority": 1
+    },
+    {
+      "id": "6dd48825d085ab4e7aff1b377f2dbbcd30e5365b858cf296064a62244dd51466",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "at": 1798571497.350374,
+      "priority": 1
+    },
+    {
+      "id": "d6bb52d406023154e17941b1eac1e050686db77e89ae2971a26a17650cf426d6",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "at": 1798571497.350374,
+      "priority": 1
+    },
+    {
+      "id": "8522eb66f194ee83cd7c21476bc5b1ad0d7fb47cad97cc3c12a0e9b2523c6c1e",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "at": 1798571497.350374,
+      "priority": 1
+    },
+    {
+      "id": "e84b8aeb2539697bd96812f78920360bc23d46aec7d7b03097b3b72462ceaaa5",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "at": 1798571497.350374,
+      "priority": 1
+    },
+    {
+      "id": "bb8a855b498b36593e3060e5556efd61a63bc2342fed833e69b6e49c877a8277",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "at": 1798571497.350374,
+      "priority": 1
+    },
+    {
+      "id": "e2e66440f265446cea70e950248c98506e1a8737feb184cecafb76cd1ed19f40",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "at": 1798571497.350374,
+      "priority": 2
+    },
+    {
+      "id": "75849833668c5a665d184b4226cd487e4890a88fd81469bf01a6bfb7bb53e266",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "at": 1798571497.350374,
+      "priority": 2
+    },
+    {
+      "id": "16db1502b9cea5c12dc24fed9842150fc493a53872b0e2627bf0811b0445be04",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "at": 1798571497.350374,
+      "priority": 1
+    },
+    {
+      "id": "d44e0099861dc50d875340ef96efffce9ff2cadd2287d575ede0886eb46c2686",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "at": 1798571497.350374,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-29",
   "cvss_cache": {
     "CVE-2026-109619": {
@@ -3657,6 +3761,10 @@
     "CVE-2026-149118": {
       "score": null,
       "at": 1798544476.4236522
+    },
+    "CVE-2026-157642": {
+      "score": null,
+      "at": 1798571507.33841
     }
   }
 }
