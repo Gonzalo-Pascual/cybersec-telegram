@@ -3194,123 +3194,21 @@
     "kev:CVE-2026-155261": 1798491324.343238,
     "553ed204241545a70ff3f729c01e1a2d7aa5e61c7fdad1a75b25ced9b89c4853": 1798515292.552904,
     "9ea61dba75cd59b1e362a1ec362d9af85fc6426e0d2e614a8f8b965d176f31cb": 1798515292.552904,
-    "452fa9c5dcb9e4ed15abf2f6265e0da67b651135c5b57b1fd5254b4cbf10abd7": 1798515292.552904
+    "452fa9c5dcb9e4ed15abf2f6265e0da67b651135c5b57b1fd5254b4cbf10abd7": 1798515292.552904,
+    "25be53b88b95d0ff92604858e9f4c721999249b8b1b7d068714d02cd6e454b3f": 1798544464.763757,
+    "5dc5c1c29c076986c0dcb62eae7515a8c2310e45dbec99c0980599c3f38462c1": 1798544464.763757,
+    "d0e028f5b8094413b81962614b7bcfbb4af2f08ed6202bf7c254d4d72ea3597a": 1798544464.763757,
+    "a6a15d1a971590540d4e0f62828dc1dc24b4d3d2adbe5fe29b2b823d72950a9d": 1798544464.763757,
+    "12bda8cff8bab69e0ad5e9f5acdb46076f99ce789d9172eae37c1957da6a13fe": 1798544464.763757,
+    "d27ec78c1430ae527cf86ab746ee53f1cdb0015ac065bc2dfb09d8f0a214736d": 1798544464.763757,
+    "19e6a7a11a6ea6a196ad919659ae0a5cd5211ae7725da098324e82f6d8b59c6c": 1798544464.763757,
+    "e289575c2fa272a240219543ef30e0d9a40b4590346ceba2acda7a07d1e7366e": 1798544464.763757,
+    "0f034264090c0a4c7ee4b086646cccf038d85974ee3cc33131b78a08ef3e0ff0": 1798544464.763757,
+    "a2282f42470fdfd0ccb823636291ce8499b16f7c4dac5f0d13d25be19903a991": 1798544464.763757,
+    "a2b48dda423eb41a7ee46fa624b1e09a80d0508eb4d81dfe985703452e7a89cf": 1798544464.763757
   },
-  "digest": [
-    {
-      "id": "4a82108abe9f8b31d40d12e910e914616c5a653deee645c9ccd285e76ace6fae",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "at": 1798491324.343238,
-      "priority": 1
-    },
-    {
-      "id": "e99a85fba9d38e8c750aecb7f59edb9848f273a1cae1d6fedc1ed6cba72fb07c",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "at": 1798491324.343238,
-      "priority": 1
-    },
-    {
-      "id": "0cbcde7e6d00434b6e987bb6d050c969255b3e1ae4cd6ccb398a852fa069a07a",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "at": 1798491324.343238,
-      "priority": 2
-    },
-    {
-      "id": "a382d2044d37302aa09d919d57f3d8666815fd4227447c681a36338d729b7bdd",
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "at": 1798491324.343238,
-      "priority": 1
-    },
-    {
-      "id": "0b3cb9cf2ed1564e58ee5a887328147c4814d2a0d68abbc9ca2913c5827b41a5",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "at": 1798491324.343238,
-      "priority": 1
-    },
-    {
-      "id": "747c3fec4270456332af464e344e984a762c21bd9b4e3b9ce0efc70ae9da03cd",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "at": 1798491324.343238,
-      "priority": 1
-    },
-    {
-      "id": "ab2b4583bc1bc1fbebe2d267c2a08b8daffde019e29f195789ed7d9992c90a1d",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "at": 1798491324.343238,
-      "priority": 1
-    },
-    {
-      "id": "91ed6d6e1fe8ffc77e29a31e74e4eab448c08737fcc3274f4848a4265a89b747",
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "at": 1798491324.343238,
-      "priority": 1
-    },
-    {
-      "id": "e2220cb0ea2a47e281997bc11fc9f365a15f7e33edcc5af6cbb7630847b7cbdd",
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "at": 1798491324.343238,
-      "priority": 1
-    },
-    {
-      "id": "2b50d5176ae09482477814150d210ac3ff0a98d48dc310550d935b0d3b1ba581",
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "at": 1798491324.343238,
-      "priority": 2
-    },
-    {
-      "id": "33459feb159bdaea3aceba9eaf562944abab6a564d12a4805679189e241033fa",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "at": 1798491324.343238,
-      "priority": 1
-    },
-    {
-      "id": "553ed204241545a70ff3f729c01e1a2d7aa5e61c7fdad1a75b25ced9b89c4853",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "at": 1798515292.552904,
-      "priority": 1
-    },
-    {
-      "id": "9ea61dba75cd59b1e362a1ec362d9af85fc6426e0d2e614a8f8b965d176f31cb",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "at": 1798515292.552904,
-      "priority": 1
-    },
-    {
-      "id": "452fa9c5dcb9e4ed15abf2f6265e0da67b651135c5b57b1fd5254b4cbf10abd7",
-      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-      "at": 1798515292.552904,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-28",
+  "digest": [],
+  "last_digest": "2026-12-29",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
@@ -3755,6 +3653,10 @@
     "CVE-2026-155101": {
       "score": 9.3,
       "at": 1798058434.1317923
+    },
+    "CVE-2026-149118": {
+      "score": null,
+      "at": 1798544476.4236522
     }
   }
 }
