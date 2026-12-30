@@ -3231,7 +3231,20 @@
     "1e0c0f2a2a3727b72331cb186b5b8bce09eb2032b3ecfa1e44d1e68c50685402": 1798644093.096517,
     "2fae0f0939e9ae671ebc8d77f1983016a04eb1d82b38f1f135123ac8a930273c": 1798644093.096517,
     "d042e2fbabb95091469183fb7d4d2b4e4a01f81a3bbf9e967c4806bc772ecc2f": 1798644093.096517,
-    "31054e50d4b0ab1b1482feccd8caabb6c2382662b38ebebded052b14fa4df91e": 1798644093.096517
+    "31054e50d4b0ab1b1482feccd8caabb6c2382662b38ebebded052b14fa4df91e": 1798644093.096517,
+    "5d6b88e88a0e9575f568ff7ab54c495aa210703631c3af87758a48bb42981480": 1798666283.063651,
+    "088863019b98731d5cde0926b7690482647c9cd6a2cea90b54cefc211b19ac8f": 1798666283.063651,
+    "b1aef73e7df788168f3ea1beb9850b4714da8d62d8ec9ed5192ccbe13ce676e3": 1798666283.063651,
+    "48997c1df324dd53ec83f89ac0888faf2f1bb53f139cb2c13cac0308def03cda": 1798666283.063651,
+    "8fa1990154c5a628e7af374fc54d11cd2806c35dae7fe837b0a6281e6ccc80f9": 1798666283.063651,
+    "kev:CVE-2026-107105": 1798666283.063651,
+    "kev:CVE-2026-149566": 1798666283.063651,
+    "kev:CVE-2026-13403": 1798666283.063651,
+    "kev:CVE-2026-107101": 1798666283.063651,
+    "kev:CVE-2026-94182": 1798666283.063651,
+    "kev:CVE-2026-160616": 1798666283.063651,
+    "kev:CVE-2026-160618": 1798666283.063651,
+    "kev:CVE-2026-160619": 1798666283.063651
   },
   "digest": [
     {
@@ -3288,6 +3301,38 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
       "at": 1798644093.096517,
+      "priority": 1
+    },
+    {
+      "id": "088863019b98731d5cde0926b7690482647c9cd6a2cea90b54cefc211b19ac8f",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "at": 1798666283.063651,
+      "priority": 1
+    },
+    {
+      "id": "b1aef73e7df788168f3ea1beb9850b4714da8d62d8ec9ed5192ccbe13ce676e3",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "at": 1798666283.063651,
+      "priority": 1
+    },
+    {
+      "id": "48997c1df324dd53ec83f89ac0888faf2f1bb53f139cb2c13cac0308def03cda",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "at": 1798666283.063651,
+      "priority": 1
+    },
+    {
+      "id": "8fa1990154c5a628e7af374fc54d11cd2806c35dae7fe837b0a6281e6ccc80f9",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "at": 1798666283.063651,
       "priority": 1
     }
   ],
@@ -3744,6 +3789,10 @@
     "CVE-2026-157642": {
       "score": null,
       "at": 1798571507.33841
+    },
+    "CVE-2026-160619": {
+      "score": 9.2,
+      "at": 1798666286.462484
     }
   }
 }
