@@ -3224,9 +3224,73 @@
     "f78252449c2d4ee3057e4c62662add4bd67ddffcf097de5304f353bee25db637": 1798591231.050108,
     "fd3a37d42db9b43fbbbb1283231b3fe0d7e9ea571c0d052dd225d433859f11f8": 1798591231.050108,
     "d0ef37b31844f7e6dc56766fd802c2ee8ced76bfd22a1f01d5dbe75dd22a181f": 1798615235.021002,
-    "32979975169fe6a891115639dc60f7b31a18dc9e6c0479fc7c7aa84386a4f8cd": 1798615235.021002
+    "32979975169fe6a891115639dc60f7b31a18dc9e6c0479fc7c7aa84386a4f8cd": 1798615235.021002,
+    "0837604ca7b1cfdf42335b67d130d59cd16b94dcdfcd4fb95ef29c82d0a25478": 1798644093.096517,
+    "75c6b5b6b95186f86f552dd3b51c3dabb903e0b21480c1f9b74f38692bca1d12": 1798644093.096517,
+    "1494a395b575485e73678cddfdb3b34ceb3ed0e0a75f293f491bbfbb4e705f76": 1798644093.096517,
+    "1e0c0f2a2a3727b72331cb186b5b8bce09eb2032b3ecfa1e44d1e68c50685402": 1798644093.096517,
+    "2fae0f0939e9ae671ebc8d77f1983016a04eb1d82b38f1f135123ac8a930273c": 1798644093.096517,
+    "d042e2fbabb95091469183fb7d4d2b4e4a01f81a3bbf9e967c4806bc772ecc2f": 1798644093.096517,
+    "31054e50d4b0ab1b1482feccd8caabb6c2382662b38ebebded052b14fa4df91e": 1798644093.096517
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "0837604ca7b1cfdf42335b67d130d59cd16b94dcdfcd4fb95ef29c82d0a25478",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "at": 1798644093.096517,
+      "priority": 2
+    },
+    {
+      "id": "75c6b5b6b95186f86f552dd3b51c3dabb903e0b21480c1f9b74f38692bca1d12",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "at": 1798644093.096517,
+      "priority": 1
+    },
+    {
+      "id": "1494a395b575485e73678cddfdb3b34ceb3ed0e0a75f293f491bbfbb4e705f76",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "at": 1798644093.096517,
+      "priority": 2
+    },
+    {
+      "id": "1e0c0f2a2a3727b72331cb186b5b8bce09eb2032b3ecfa1e44d1e68c50685402",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "at": 1798644093.096517,
+      "priority": 1
+    },
+    {
+      "id": "2fae0f0939e9ae671ebc8d77f1983016a04eb1d82b38f1f135123ac8a930273c",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "at": 1798644093.096517,
+      "priority": 2
+    },
+    {
+      "id": "d042e2fbabb95091469183fb7d4d2b4e4a01f81a3bbf9e967c4806bc772ecc2f",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "at": 1798644093.096517,
+      "priority": 1
+    },
+    {
+      "id": "31054e50d4b0ab1b1482feccd8caabb6c2382662b38ebebded052b14fa4df91e",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "at": 1798644093.096517,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-30",
   "cvss_cache": {
     "CVE-2026-109619": {
