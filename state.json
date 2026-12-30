@@ -3220,7 +3220,9 @@
     "kev:CVE-2026-161211": 1798571497.350374,
     "kev:CVE-2026-52728": 1798571497.350374,
     "kev:CVE-2020-15175": 1798571497.350374,
-    "kev:CVE-2026-149358": 1798571497.350374
+    "kev:CVE-2026-149358": 1798571497.350374,
+    "f78252449c2d4ee3057e4c62662add4bd67ddffcf097de5304f353bee25db637": 1798591231.050108,
+    "fd3a37d42db9b43fbbbb1283231b3fe0d7e9ea571c0d052dd225d433859f11f8": 1798591231.050108
   },
   "digest": [
     {
@@ -3309,6 +3311,22 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "at": 1798571497.350374,
+      "priority": 1
+    },
+    {
+      "id": "f78252449c2d4ee3057e4c62662add4bd67ddffcf097de5304f353bee25db637",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "at": 1798591231.050108,
+      "priority": 1
+    },
+    {
+      "id": "fd3a37d42db9b43fbbbb1283231b3fe0d7e9ea571c0d052dd225d433859f11f8",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "at": 1798591231.050108,
       "priority": 1
     }
   ],
