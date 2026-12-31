@@ -3246,115 +3246,16 @@
     "kev:CVE-2026-160618": 1798666283.063651,
     "kev:CVE-2026-160619": 1798666283.063651,
     "7d402d259b61afabb2690bfcc7dcdfdf7e11123cb0b37061abb56528b34cb128": 1798682027.450351,
-    "a06d981ad3bf8f5cbb0d5a8cb9f74762c62b30bdc452dacb1a6104e3ffdfa98f": 1798682027.450351
+    "a06d981ad3bf8f5cbb0d5a8cb9f74762c62b30bdc452dacb1a6104e3ffdfa98f": 1798682027.450351,
+    "cd7aa38561584512e8788688238c090df289dad900f9d597183e3ab5ed73e563": 1798708402.679456,
+    "f79d454c03b59c9f9925a3e8e7f6982c12a75cbdf6ebf5363d62375ab26dc3a2": 1798708402.679456,
+    "b24ec2fdc18b4724b11a71bdfe4b49aa09a296508b8d5e20063104309b193eec": 1798708402.679456,
+    "8bc01152f4408cf40e17e353def4b8ade2409b18f37e4517a9cd7c951bc5fdb2": 1798708402.679456,
+    "3e6bcfc500b24b583e84f71c1eab65c1a00a03ff85ea1d3734e07be712073a39": 1798708402.679456,
+    "bd3301895c73dd1104e39c86a62184d6b8ccfe605f90cec3993277d36c3f2593": 1798708402.679456
   },
-  "digest": [
-    {
-      "id": "0837604ca7b1cfdf42335b67d130d59cd16b94dcdfcd4fb95ef29c82d0a25478",
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "at": 1798644093.096517,
-      "priority": 2
-    },
-    {
-      "id": "75c6b5b6b95186f86f552dd3b51c3dabb903e0b21480c1f9b74f38692bca1d12",
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-      "at": 1798644093.096517,
-      "priority": 1
-    },
-    {
-      "id": "1494a395b575485e73678cddfdb3b34ceb3ed0e0a75f293f491bbfbb4e705f76",
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "at": 1798644093.096517,
-      "priority": 2
-    },
-    {
-      "id": "1e0c0f2a2a3727b72331cb186b5b8bce09eb2032b3ecfa1e44d1e68c50685402",
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-      "at": 1798644093.096517,
-      "priority": 1
-    },
-    {
-      "id": "2fae0f0939e9ae671ebc8d77f1983016a04eb1d82b38f1f135123ac8a930273c",
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "at": 1798644093.096517,
-      "priority": 2
-    },
-    {
-      "id": "d042e2fbabb95091469183fb7d4d2b4e4a01f81a3bbf9e967c4806bc772ecc2f",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "at": 1798644093.096517,
-      "priority": 1
-    },
-    {
-      "id": "31054e50d4b0ab1b1482feccd8caabb6c2382662b38ebebded052b14fa4df91e",
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "at": 1798644093.096517,
-      "priority": 1
-    },
-    {
-      "id": "088863019b98731d5cde0926b7690482647c9cd6a2cea90b54cefc211b19ac8f",
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "at": 1798666283.063651,
-      "priority": 1
-    },
-    {
-      "id": "b1aef73e7df788168f3ea1beb9850b4714da8d62d8ec9ed5192ccbe13ce676e3",
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "at": 1798666283.063651,
-      "priority": 1
-    },
-    {
-      "id": "48997c1df324dd53ec83f89ac0888faf2f1bb53f139cb2c13cac0308def03cda",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "at": 1798666283.063651,
-      "priority": 1
-    },
-    {
-      "id": "8fa1990154c5a628e7af374fc54d11cd2806c35dae7fe837b0a6281e6ccc80f9",
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "at": 1798666283.063651,
-      "priority": 1
-    },
-    {
-      "id": "7d402d259b61afabb2690bfcc7dcdfdf7e11123cb0b37061abb56528b34cb128",
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "at": 1798682027.450351,
-      "priority": 1
-    },
-    {
-      "id": "a06d981ad3bf8f5cbb0d5a8cb9f74762c62b30bdc452dacb1a6104e3ffdfa98f",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "at": 1798682027.450351,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-30",
+  "digest": [],
+  "last_digest": "2026-12-31",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
