@@ -3252,9 +3252,56 @@
     "b24ec2fdc18b4724b11a71bdfe4b49aa09a296508b8d5e20063104309b193eec": 1798708402.679456,
     "8bc01152f4408cf40e17e353def4b8ade2409b18f37e4517a9cd7c951bc5fdb2": 1798708402.679456,
     "3e6bcfc500b24b583e84f71c1eab65c1a00a03ff85ea1d3734e07be712073a39": 1798708402.679456,
-    "bd3301895c73dd1104e39c86a62184d6b8ccfe605f90cec3993277d36c3f2593": 1798708402.679456
+    "bd3301895c73dd1104e39c86a62184d6b8ccfe605f90cec3993277d36c3f2593": 1798708402.679456,
+    "0642982f5008084d21a698385607f0e6dd14c294f5363bf106371cb1cde1108c": 1798737765.608322,
+    "68f0eb3d82638abb494974c4a08155da5f6b8a40f4956edd72e2c45e6d54a8ad": 1798737765.608322,
+    "add43481f21e88c55a71ffd9f85856d51bd3ad420cb2e1b14698d45a9fb75646": 1798737765.608322,
+    "7a22e39b71bc7c08b2cda7e94d202858e217f7957f2bd33c4083ae318d556c91": 1798737765.608322,
+    "ed05c09f705e0e016808ceda5b637a1e19587eafbfc4a072c14ab35570307ada": 1798737765.608322,
+    "kev:CVE-2026-160777": 1798737765.608322
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "0642982f5008084d21a698385607f0e6dd14c294f5363bf106371cb1cde1108c",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "at": 1798737765.608322,
+      "priority": 1
+    },
+    {
+      "id": "68f0eb3d82638abb494974c4a08155da5f6b8a40f4956edd72e2c45e6d54a8ad",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "at": 1798737765.608322,
+      "priority": 1
+    },
+    {
+      "id": "add43481f21e88c55a71ffd9f85856d51bd3ad420cb2e1b14698d45a9fb75646",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "at": 1798737765.608322,
+      "priority": 1
+    },
+    {
+      "id": "7a22e39b71bc7c08b2cda7e94d202858e217f7957f2bd33c4083ae318d556c91",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "at": 1798737765.608322,
+      "priority": 1
+    },
+    {
+      "id": "ed05c09f705e0e016808ceda5b637a1e19587eafbfc4a072c14ab35570307ada",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "at": 1798737765.608322,
+      "priority": 1
+    }
+  ],
   "last_digest": "2026-12-31",
   "cvss_cache": {
     "CVE-2026-109619": {
