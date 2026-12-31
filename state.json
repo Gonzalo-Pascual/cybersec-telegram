@@ -3258,7 +3258,8 @@
     "add43481f21e88c55a71ffd9f85856d51bd3ad420cb2e1b14698d45a9fb75646": 1798737765.608322,
     "7a22e39b71bc7c08b2cda7e94d202858e217f7957f2bd33c4083ae318d556c91": 1798737765.608322,
     "ed05c09f705e0e016808ceda5b637a1e19587eafbfc4a072c14ab35570307ada": 1798737765.608322,
-    "kev:CVE-2026-160777": 1798737765.608322
+    "kev:CVE-2026-160777": 1798737765.608322,
+    "dbf814ecb97919545592c366c46af3957c2ea8adfb2674ce77fdf3e02e23063a": 1798757133.28429
   },
   "digest": [
     {
@@ -3299,6 +3300,14 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "at": 1798737765.608322,
+      "priority": 1
+    },
+    {
+      "id": "dbf814ecb97919545592c366c46af3957c2ea8adfb2674ce77fdf3e02e23063a",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "at": 1798757133.28429,
       "priority": 1
     }
   ],
