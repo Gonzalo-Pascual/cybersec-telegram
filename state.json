@@ -3244,7 +3244,9 @@
     "kev:CVE-2026-94182": 1798666283.063651,
     "kev:CVE-2026-160616": 1798666283.063651,
     "kev:CVE-2026-160618": 1798666283.063651,
-    "kev:CVE-2026-160619": 1798666283.063651
+    "kev:CVE-2026-160619": 1798666283.063651,
+    "7d402d259b61afabb2690bfcc7dcdfdf7e11123cb0b37061abb56528b34cb128": 1798682027.450351,
+    "a06d981ad3bf8f5cbb0d5a8cb9f74762c62b30bdc452dacb1a6104e3ffdfa98f": 1798682027.450351
   },
   "digest": [
     {
@@ -3333,6 +3335,22 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
       "at": 1798666283.063651,
+      "priority": 1
+    },
+    {
+      "id": "7d402d259b61afabb2690bfcc7dcdfdf7e11123cb0b37061abb56528b34cb128",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "at": 1798682027.450351,
+      "priority": 1
+    },
+    {
+      "id": "a06d981ad3bf8f5cbb0d5a8cb9f74762c62b30bdc452dacb1a6104e3ffdfa98f",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "at": 1798682027.450351,
       "priority": 1
     }
   ],
