@@ -3260,59 +3260,14 @@
     "ed05c09f705e0e016808ceda5b637a1e19587eafbfc4a072c14ab35570307ada": 1798737765.608322,
     "kev:CVE-2026-160777": 1798737765.608322,
     "dbf814ecb97919545592c366c46af3957c2ea8adfb2674ce77fdf3e02e23063a": 1798757133.28429,
-    "d8618f6ac1c294e8e242ef4f0a32d7c7005a534b38e370243c13807fd562d750": 1798773641.401298
+    "d8618f6ac1c294e8e242ef4f0a32d7c7005a534b38e370243c13807fd562d750": 1798773641.401298,
+    "c8ddbc988efcedc0f7ff39cfdd790328116935c100f81729bdf2dab5aca403e5": 1798803096.732313,
+    "af5029a990181561758e2d58a1a4e6c3a8425dc1940df274545fb643f1aa9b20": 1798803096.732313,
+    "f115a3ac505bfd5578777eb4ba11d42c263f69dd492cb67b9436981fd93381d1": 1798803096.732313,
+    "a9126c96dbea942f9029610c597831a24790aeacc86b569cc51ebabcb5a888e5": 1798803096.732313
   },
-  "digest": [
-    {
-      "id": "0642982f5008084d21a698385607f0e6dd14c294f5363bf106371cb1cde1108c",
-      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "at": 1798737765.608322,
-      "priority": 1
-    },
-    {
-      "id": "68f0eb3d82638abb494974c4a08155da5f6b8a40f4956edd72e2c45e6d54a8ad",
-      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "at": 1798737765.608322,
-      "priority": 1
-    },
-    {
-      "id": "add43481f21e88c55a71ffd9f85856d51bd3ad420cb2e1b14698d45a9fb75646",
-      "title": "Zoho confirms data breach after hackers compromise employee accounts",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "at": 1798737765.608322,
-      "priority": 1
-    },
-    {
-      "id": "7a22e39b71bc7c08b2cda7e94d202858e217f7957f2bd33c4083ae318d556c91",
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "at": 1798737765.608322,
-      "priority": 1
-    },
-    {
-      "id": "ed05c09f705e0e016808ceda5b637a1e19587eafbfc4a072c14ab35570307ada",
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "at": 1798737765.608322,
-      "priority": 1
-    },
-    {
-      "id": "dbf814ecb97919545592c366c46af3957c2ea8adfb2674ce77fdf3e02e23063a",
-      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-      "at": 1798757133.28429,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2026-12-31",
+  "digest": [],
+  "last_digest": "2027-01-01",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
