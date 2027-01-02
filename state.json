@@ -3267,35 +3267,11 @@
     "a9126c96dbea942f9029610c597831a24790aeacc86b569cc51ebabcb5a888e5": 1798803096.732313,
     "a9c59119a897797950cc94a3283e3234429cd56799ff9de33516fd09818f68ce": 1798829976.637144,
     "679e58266e6e7eb82df8ac10de54cbd146673ff5ca40db80b0323034a1058179": 1798829976.637144,
-    "7fcbb71ac74616f256b23545ce1e3daf58ce9bc157fa3a27ccbda841b7aa7b05": 1798829976.637144
+    "7fcbb71ac74616f256b23545ce1e3daf58ce9bc157fa3a27ccbda841b7aa7b05": 1798829976.637144,
+    "0229ab5b4e5ecf88b9a7cb78829e1fb9d32b08f7403bd37f63137ccb06790f27": 1798873783.279235
   },
-  "digest": [
-    {
-      "id": "a9c59119a897797950cc94a3283e3234429cd56799ff9de33516fd09818f68ce",
-      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
-      "at": 1798829976.637144,
-      "priority": 1
-    },
-    {
-      "id": "679e58266e6e7eb82df8ac10de54cbd146673ff5ca40db80b0323034a1058179",
-      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-      "at": 1798829976.637144,
-      "priority": 1
-    },
-    {
-      "id": "7fcbb71ac74616f256b23545ce1e3daf58ce9bc157fa3a27ccbda841b7aa7b05",
-      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-      "at": 1798829976.637144,
-      "priority": 1
-    }
-  ],
-  "last_digest": "2027-01-01",
+  "digest": [],
+  "last_digest": "2027-01-02",
   "cvss_cache": {
     "CVE-2026-109619": {
       "score": 9.2,
