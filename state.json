@@ -3268,9 +3268,37 @@
     "a9c59119a897797950cc94a3283e3234429cd56799ff9de33516fd09818f68ce": 1798829976.637144,
     "679e58266e6e7eb82df8ac10de54cbd146673ff5ca40db80b0323034a1058179": 1798829976.637144,
     "7fcbb71ac74616f256b23545ce1e3daf58ce9bc157fa3a27ccbda841b7aa7b05": 1798829976.637144,
-    "0229ab5b4e5ecf88b9a7cb78829e1fb9d32b08f7403bd37f63137ccb06790f27": 1798873783.279235
+    "0229ab5b4e5ecf88b9a7cb78829e1fb9d32b08f7403bd37f63137ccb06790f27": 1798873783.279235,
+    "8019f558e13e00dc79e813ba535eaf59bc2b3ec262757209c86f27dd4e99cd84": 1798900101.002621,
+    "37196309430efe9339df9e0c3c69180fa9cbfc9df4ab03ce3f16e03fe0d48a24": 1798900101.002621,
+    "a79404b24de6221f847e163d2c3a6440f11a4876ceadec071411561ac7e112b1": 1798900101.002621
   },
-  "digest": [],
+  "digest": [
+    {
+      "id": "8019f558e13e00dc79e813ba535eaf59bc2b3ec262757209c86f27dd4e99cd84",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "at": 1798900101.002621,
+      "priority": 1
+    },
+    {
+      "id": "37196309430efe9339df9e0c3c69180fa9cbfc9df4ab03ce3f16e03fe0d48a24",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "at": 1798900101.002621,
+      "priority": 1
+    },
+    {
+      "id": "a79404b24de6221f847e163d2c3a6440f11a4876ceadec071411561ac7e112b1",
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "at": 1798900101.002621,
+      "priority": 2
+    }
+  ],
   "last_digest": "2027-01-02",
   "cvss_cache": {
     "CVE-2026-109619": {
